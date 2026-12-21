@@ -1,0 +1,93 @@
+{
+  "load": {
+    "load_time_s": 16.059,
+    "model_path": "/workspace/embodied_infer/models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+    "policy_type": "smolvla",
+    "device": "cuda",
+    "n_action_steps": 10,
+    "num_steps": 10,
+    "use_amp": false
+  },
+  "warmup": {
+    "first_infer_ms": 929.956,
+    "warmup_actions": 50
+  },
+  "episode": {
+    "task_id": 8,
+    "seed": 1000,
+    "success": true,
+    "failure_type": null,
+    "error": null,
+    "steps": 103,
+    "sim_time_s": 0.206,
+    "wall_time_s": 32.809,
+    "action_frequency_hz": 3.139,
+    "reward": 1.0,
+    "policy_ms": {
+      "count": 103,
+      "mean_ms": 18.7177,
+      "p50_ms": 0.0028,
+      "p95_ms": 0.0056,
+      "p99_ms": 641.056,
+      "max_ms": 664.1869,
+      "hz": 53.43
+    },
+    "env_step_ms": {
+      "count": 103,
+      "mean_ms": 299.7448,
+      "p50_ms": 294.91,
+      "p95_ms": 342.8866,
+      "p99_ms": 385.2022,
+      "max_ms": 392.374,
+      "hz": 3.34
+    },
+    "video_frames": 103,
+    "video_path": "candidate/single_task/episode.mp4",
+    "steps_csv": "candidate/single_task/steps.csv"
+  },
+  "backend": {
+    "load_time_s": 16.059,
+    "first_infer_ms": 929.956,
+    "inference": {
+      "count": 4,
+      "mean_ms": 712.7193,
+      "p50_ms": 650.4015,
+      "p95_ms": 929.9563,
+      "p99_ms": 929.9563,
+      "max_ms": 929.9563,
+      "hz": 1.4
+    },
+    "preprocess": {
+      "count": 4,
+      "mean_ms": 5.8736,
+      "p50_ms": 1.6673,
+      "p95_ms": 18.5768,
+      "p99_ms": 18.5768,
+      "max_ms": 18.5768,
+      "hz": 170.25
+    },
+    "postprocess": {
+      "count": 4,
+      "mean_ms": 0.9605,
+      "p50_ms": 0.4252,
+      "p95_ms": 2.6084,
+      "p99_ms": 2.6084,
+      "max_ms": 2.6084,
+      "hz": 1041.15
+    },
+    "actions_per_infer": {
+      "count": 4,
+      "mean": 50.0,
+      "min": 50,
+      "max": 50
+    },
+    "gpu_memory": {
+      "available": true,
+      "device": "Tesla T4",
+      "allocated_gib": 0.871,
+      "reserved_gib": 1.037,
+      "peak_allocated_gib": 1.009,
+      "peak_reserved_gib": 1.037
+    }
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "threshold_policy": {
+    "fp32_strict": {
+      "max_abs_error": 0.001,
+      "mean_abs_error": 0.0001,
+      "cosine_similarity": 0.999999
+    },
+    "fp16_visual_feature_screening": {
+      "max_abs_error": 0.12,
+      "mean_abs_error": 0.01,
+      "cosine_similarity": 0.9999
+    },
+    "note": "FP16 screening is an engineering filter, not a guarantee of task success."
+  },
+  "items": [
+    {
+      "scope": "PyTorch AMP action diff",
+      "candidate": "B1_fp16_steps10",
+      "reference": "B0_fp32_steps10",
+      "gpu": "Tesla T4",
+      "max_abs_error": 0.003567,
+      "mean_abs_error": 0.000939,
+      "cosine_similarity": "",
+      "passed": "finite action check passed",
+      "source_file": "results/phase3/pytorch_optimization/Tesla_T4_inference/numerical_validation.json"
+    },
+    {
+      "scope": "PyTorch AMP action diff",
+      "candidate": "B3_fp16_steps5",
+      "reference": "B0_fp32_steps10",
+      "gpu": "Tesla T4",
+      "max_abs_error": 0.076699,
+      "mean_abs_error": 0.010168,
+      "cosine_similarity": "",
+      "passed": "finite action check passed",
+      "source_file": "results/phase3/pytorch_optimization/Tesla_T4_inference/numerical_validation.json"
+    },
+    {
+      "scope": "ONNX CPU visual tokens",
+      "candidate": "ONNX Runtime CPU FP32",
+      "reference": "PyTorch CPU FP32",
+      "gpu": "CPU only",
+      "max_abs_error": 9.1552734375e-05,
+      "mean_abs_error": 7.650488271337963e-06,
+      "cosine_similarity": "",
+      "passed": true,
+      "source_file": "results/phase3/onnx/benchmark/cpu_benchmark_summary.json"
+    },
+    {
+      "scope": "ONNX GPU FP32 visual tokens",
+      "candidate": "B1_vs_B0",
+      "reference": "B0_pytorch_gpu_fp32",
+      "gpu": "Tesla T4",
+      "max_abs_error": 4.57763671875e-05,
+      "mean_abs_error": 4.931789536991952e-06,
+      "cosine_similarity": "",
+      "passed": true,
+      "source_file": "results/phase3/onnx/gpu_benchmark/Tesla_T4_Day7/numerical_validation.json"
+    },
+    {
+      "scope": "ONNX GPU FP32 visual tokens",
+      "candidate": "B2a_vs_B0",
+      "reference": "B0_pytorch_gpu_fp32",
+      "gpu": "Tesla T4",
+      "max_abs_error": 4.57763671875e-05,
+      "mean_abs_error": 4.931789536991952e-06,
+      "cosine_similarity": "",
+      "passed": true,
+      "source_file": "results/phase3/onnx/gpu_benchmark/Tesla_T4_Day7/numerical_validation.json"
+    },
+    {
+      "scope": "ONNX GPU FP32 visual tokens",
+      "candidate": "B2b_vs_B0",
+      "reference": "B0_pytorch_gpu_fp32",
+      "gpu": "Tesla T4",
+      "max_abs_error": 4.57763671875e-05,
+      "mean_abs_error": 4.931789536991952e-06,
+      "cosine_similarity": "",
+      "passed": true,
+      "source_file": "results/phase3/onnx/gpu_benchmark/Tesla_T4_Day7/numerical_validation.json"
+    },
+    {
+      "scope": "ONNX GPU FP16 visual tokens",
+      "candidate": "B3_vs_B0",
+      "reference": "B0 PyTorch GPU FP32 recreated",
+      "gpu": "Tesla T4",
+      "max_abs_error": 0.09949493408203125,
+      "mean_abs_error": 0.006866263891504331,
+      "cosine_similarity": 0.9999976171651639,
+      "passed": true,
+      "source_file": "results/phase3/onnx/fp16_benchmark/Tesla_T4_Day8/numerical_validation.json",
+      "note": "passed pragmatic screening: max_abs <= 0.12, mean_abs <= 0.01, cosine >= 0.9999"
+    },
+    {
+      "scope": "ONNX GPU FP16 visual tokens",
+      "candidate": "B4_vs_B0",
+      "reference": "B0 PyTorch GPU FP32 recreated",
+      "gpu": "Tesla T4",
+      "max_abs_error": 0.09949493408203125,
+      "mean_abs_error": 0.006866263891504331,
+      "cosine_similarity": 0.9999976171651639,
+      "passed": true,
+      "source_file": "results/phase3/onnx/fp16_benchmark/Tesla_T4_Day8/numerical_validation.json",
+      "note": "passed pragmatic screening: max_abs <= 0.12, mean_abs <= 0.01, cosine >= 0.9999"
+    },
+    {
+      "scope": "ONNX GPU FP16 visual tokens",
+      "candidate": "B5_vs_B0",
+      "reference": "B0 PyTorch GPU FP32 recreated",
+      "gpu": "Tesla T4",
+      "max_abs_error": 18.1388943195343,
+      "mean_abs_error": 1.5513401077917743,
+      "cosine_similarity": 0.8871473980160584,
+      "passed": false,
+      "source_file": "results/phase3/onnx/fp16_benchmark/Tesla_T4_Day8/numerical_validation.json",
+      "note": "failed screening: naive PyTorch FP16 changes position-id dtype and output distribution"
+    },
+    {
+      "scope": "ONNX closed-loop visual/action",
+      "candidate": "B_onnx_fp32_vs_native_pytorch",
+      "reference": "native PyTorch",
+      "gpu": "Tesla T4",
+      "max_abs_error": 18.046875,
+      "mean_abs_error": 1.551207080297172,
+      "cosine_similarity": 0.8869924545288086,
+      "passed": "informational",
+      "source_file": "results/phase3/onnx/closed_loop/Tesla_T4_Day9/numerical_validation.json",
+      "note": "Token differences are not used as final task criterion."
+    },
+    {
+      "scope": "ONNX closed-loop visual/action",
+      "candidate": "C_onnx_fp16_vs_native_pytorch",
+      "reference": "native PyTorch",
+      "gpu": "Tesla T4",
+      "max_abs_error": 18.046875,
+      "mean_abs_error": 1.5512533990278219,
+      "cosine_similarity": 0.8869810700416565,
+      "passed": "informational",
+      "source_file": "results/phase3/onnx/closed_loop/Tesla_T4_Day9/numerical_validation.json",
+      "note": "Token differences are not used as final task criterion."
+    },
+    {
+      "scope": "ONNX closed-loop visual/action",
+      "candidate": "C_onnx_fp16_vs_B_onnx_fp32",
+      "reference": "native PyTorch",
+      "gpu": "Tesla T4",
+      "max_abs_error": 0.5,
+      "mean_abs_error": 0.006716454564593732,
+      "cosine_similarity": 0.9999963641166687,
+      "passed": "informational",
+      "source_file": "results/phase3/onnx/closed_loop/Tesla_T4_Day9/numerical_validation.json",
+      "note": "Token differences are not used as final task criterion."
+    },
+    {
+      "scope": "ONNX closed-loop visual/action",
+      "candidate": "B_onnx_fp32_task8_seed1000_action_trajectory_vs_A",
+      "reference": "native PyTorch",
+      "gpu": "Tesla T4",
+      "max_abs_error": 1.9830648303031921,
+      "mean_abs_error": 0.072918111906789,
+      "cosine_similarity": null,
+      "passed": "informational",
+      "source_file": "results/phase3/onnx/closed_loop/Tesla_T4_Day9/numerical_validation.json",
+      "note": "仅描述同一 task/seed 的实际动作差异，不作为严格数值一致性判据。"
+    },
+    {
+      "scope": "ONNX closed-loop visual/action",
+      "candidate": "C_onnx_fp16_task8_seed1000_action_trajectory_vs_A",
+      "reference": "native PyTorch",
+      "gpu": "Tesla T4",
+      "max_abs_error": 2.0,
+      "mean_abs_error": 0.05842244853959027,
+      "cosine_similarity": null,
+      "passed": "informational",
+      "source_file": "results/phase3/onnx/closed_loop/Tesla_T4_Day9/numerical_validation.json",
+      "note": "仅描述同一 task/seed 的实际动作差异，不作为严格数值一致性判据。"
+    },
+    {
+      "scope": "TensorRT visual tokens",
+      "candidate": "R0_vs_R0_reference",
+      "reference": "ORT visual tokens",
+      "gpu": "Tesla V100",
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "cosine_similarity": 1.0,
+      "passed": true,
+      "source_file": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/numerical_validation.json"
+    },
+    {
+      "scope": "TensorRT visual tokens",
+      "candidate": "R1_vs_R1_reference",
+      "reference": "ORT visual tokens",
+      "gpu": "Tesla V100",
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "cosine_similarity": 1.0,
+      "passed": true,
+      "source_file": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/numerical_validation.json"
+    },
+    {
+      "scope": "TensorRT visual tokens",
+      "candidate": "R2_trt_fp32_vs_R0_ort_fp32",
+      "reference": "ORT visual tokens",
+      "gpu": "Tesla V100",
+      "max_abs_error": 8.392333984375e-05,
+      "mean_abs_error": 6.4739857407403175e-06,
+      "cosine_similarity": 1.0,
+      "passed": true,
+      "source_file": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/numerical_validation.json"
+    },
+    {
+      "scope": "TensorRT visual tokens",
+      "candidate": "S1_trt_day1_fp32equiv_vs_R1_ort_fp16",
+      "reference": "ORT visual tokens",
+      "gpu": "Tesla V100",
+      "max_abs_error": 0.0994720458984375,
+      "mean_abs_error": 0.006688372787471053,
+      "cosine_similarity": 0.9999972581863403,
+      "passed": true,
+      "source_file": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/numerical_validation.json"
+    },
+    {
+      "scope": "TensorRT visual tokens",
+      "candidate": "trt_strongly_typed_fp16onnx_vs_R1_ort_fp16",
+      "reference": "ORT visual tokens",
+      "gpu": "Tesla V100",
+      "max_abs_error": 0.453125,
+      "mean_abs_error": 0.030752701315213925,
+      "cosine_similarity": 0.9999480843544006,
+      "passed": false,
+      "source_file": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/numerical_validation.json"
+    },
+    {
+      "scope": "TensorRT visual tokens",
+      "candidate": "trt_obey_control_fp32_vs_R1_ort_fp16",
+      "reference": "ORT visual tokens",
+      "gpu": "Tesla V100",
+      "max_abs_error": 18.208984375,
+      "mean_abs_error": 1.549921419972088,
+      "cosine_similarity": 0.887119472026825,
+      "passed": false,
+      "source_file": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/numerical_validation.json"
+    },
+    {
+      "scope": "C++ deployment visual tokens",
+      "candidate": "C++ TensorRT FP32",
+      "reference": "Python TensorRT FP32",
+      "gpu": "Tesla V100",
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "cosine_similarity": 1.0,
+      "passed": true,
+      "source_file": "results/phase4/cpp_deployment/Tesla_V100_SXM2_32GB_run01/numerical_validation.json"
+    }
+  ]
+}

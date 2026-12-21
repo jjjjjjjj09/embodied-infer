@@ -1,0 +1,286 @@
+{
+  "B0_fp32_steps10": {
+    "group": {
+      "name": "B0_fp32_steps10",
+      "precision": "fp32",
+      "num_denoising_steps": 10,
+      "n_action_steps": 10
+    },
+    "load": {
+      "load_time_s": 15.525,
+      "model_path": "/workspace/embodied_infer/models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+      "policy_type": "smolvla",
+      "device": "cuda",
+      "precision": "fp32",
+      "autocast_enabled": false,
+      "n_action_steps": 50,
+      "num_steps": 10,
+      "denoising_steps_effective": 10,
+      "use_amp": false
+    },
+    "raw_shape": [
+      1,
+      50,
+      7
+    ],
+    "post_shape": [
+      10,
+      7
+    ],
+    "finite": true,
+    "valid": true,
+    "validation_error": "",
+    "post_min": -1.0,
+    "post_max": 0.7812790870666504,
+    "denoise_step_calls": 10,
+    "denoise_steps_config": 10,
+    "runtime_dtype_probe": {
+      "precision_config": "fp32",
+      "autocast_enabled": false,
+      "input_dtypes": {
+        "observation.state": "float32",
+        "observation.images.camera1": "float32",
+        "observation.images.camera2": "float32",
+        "observation.language.tokens": "int64",
+        "observation.language.attention_mask": "bool"
+      },
+      "module_output_dtypes": {
+        "state_proj": "float32",
+        "action_out_proj": "float32"
+      }
+    },
+    "raw_action_first": [
+      -0.03496544063091278,
+      -0.2889103591442108,
+      0.2683134078979492,
+      0.12383830547332764,
+      -0.4872550964355469,
+      0.48043036460876465,
+      -0.955232560634613
+    ],
+    "post_action_first": [
+      0.05104982852935791,
+      -0.02249644696712494,
+      0.028953589498996735,
+      0.0054005966521799564,
+      -0.025245167315006256,
+      0.0322301909327507,
+      -1.0
+    ],
+    "mae_vs_b0": 0.0,
+    "max_abs_diff_vs_b0": 0.0
+  },
+  "B1_fp16_steps10": {
+    "group": {
+      "name": "B1_fp16_steps10",
+      "precision": "fp16",
+      "num_denoising_steps": 10,
+      "n_action_steps": 10
+    },
+    "load": {
+      "load_time_s": 15.683,
+      "model_path": "/workspace/embodied_infer/models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+      "policy_type": "smolvla",
+      "device": "cuda",
+      "precision": "fp16",
+      "autocast_enabled": true,
+      "n_action_steps": 50,
+      "num_steps": 10,
+      "denoising_steps_effective": 10,
+      "use_amp": true
+    },
+    "raw_shape": [
+      1,
+      50,
+      7
+    ],
+    "post_shape": [
+      10,
+      7
+    ],
+    "finite": true,
+    "valid": true,
+    "validation_error": "",
+    "post_min": -1.0,
+    "post_max": 0.7817670106887817,
+    "denoise_step_calls": 10,
+    "denoise_steps_config": 10,
+    "runtime_dtype_probe": {
+      "precision_config": "fp16",
+      "autocast_enabled": true,
+      "input_dtypes": {
+        "observation.state": "float32",
+        "observation.images.camera1": "float32",
+        "observation.images.camera2": "float32",
+        "observation.language.tokens": "int64",
+        "observation.language.attention_mask": "bool"
+      },
+      "module_output_dtypes": {
+        "state_proj": "float16",
+        "action_out_proj": "float16"
+      }
+    },
+    "raw_action_first": [
+      -0.029277265071868896,
+      -0.2846641540527344,
+      0.2721426486968994,
+      0.12263768911361694,
+      -0.48935502767562866,
+      0.47848600149154663,
+      -0.9547790288925171
+    ],
+    "post_action_first": [
+      0.05295834690332413,
+      -0.020889483392238617,
+      0.030656561255455017,
+      0.005353480577468872,
+      -0.025378286838531494,
+      0.032078586518764496,
+      -1.0
+    ],
+    "mae_vs_b0": 0.000939,
+    "max_abs_diff_vs_b0": 0.003567
+  },
+  "B2_fp32_steps5": {
+    "group": {
+      "name": "B2_fp32_steps5",
+      "precision": "fp32",
+      "num_denoising_steps": 5,
+      "n_action_steps": 10
+    },
+    "load": {
+      "load_time_s": 15.757,
+      "model_path": "/workspace/embodied_infer/models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+      "policy_type": "smolvla",
+      "device": "cuda",
+      "precision": "fp32",
+      "autocast_enabled": false,
+      "n_action_steps": 50,
+      "num_steps": 5,
+      "denoising_steps_effective": 5,
+      "use_amp": false
+    },
+    "raw_shape": [
+      1,
+      50,
+      7
+    ],
+    "post_shape": [
+      10,
+      7
+    ],
+    "finite": true,
+    "valid": true,
+    "validation_error": "",
+    "post_min": -0.9984511137008667,
+    "post_max": 0.7828423380851746,
+    "denoise_step_calls": 5,
+    "denoise_steps_config": 5,
+    "runtime_dtype_probe": {
+      "precision_config": "fp32",
+      "autocast_enabled": false,
+      "input_dtypes": {
+        "observation.state": "float32",
+        "observation.images.camera1": "float32",
+        "observation.images.camera2": "float32",
+        "observation.language.tokens": "int64",
+        "observation.language.attention_mask": "bool"
+      },
+      "module_output_dtypes": {
+        "state_proj": "float32",
+        "action_out_proj": "float32"
+      }
+    },
+    "raw_action_first": [
+      -0.004984287545084953,
+      -0.2338101714849472,
+      0.29233381152153015,
+      0.19371448457241058,
+      -0.4622676372528076,
+      0.43777501583099365,
+      -0.9497986435890198
+    ],
+    "post_action_first": [
+      0.06110921874642372,
+      -0.001643948256969452,
+      0.039636142551898956,
+      0.008142785169184208,
+      -0.023661136627197266,
+      0.02890433929860592,
+      -0.9982683658599854
+    ],
+    "mae_vs_b0": 0.009973,
+    "max_abs_diff_vs_b0": 0.075071
+  },
+  "B3_fp16_steps5": {
+    "group": {
+      "name": "B3_fp16_steps5",
+      "precision": "fp16",
+      "num_denoising_steps": 5,
+      "n_action_steps": 10
+    },
+    "load": {
+      "load_time_s": 15.325,
+      "model_path": "/workspace/embodied_infer/models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+      "policy_type": "smolvla",
+      "device": "cuda",
+      "precision": "fp16",
+      "autocast_enabled": true,
+      "n_action_steps": 50,
+      "num_steps": 5,
+      "denoising_steps_effective": 5,
+      "use_amp": true
+    },
+    "raw_shape": [
+      1,
+      50,
+      7
+    ],
+    "post_shape": [
+      10,
+      7
+    ],
+    "finite": true,
+    "valid": true,
+    "validation_error": "",
+    "post_min": -0.9982439279556274,
+    "post_max": 0.7837125062942505,
+    "denoise_step_calls": 5,
+    "denoise_steps_config": 5,
+    "runtime_dtype_probe": {
+      "precision_config": "fp16",
+      "autocast_enabled": true,
+      "input_dtypes": {
+        "observation.state": "float32",
+        "observation.images.camera1": "float32",
+        "observation.images.camera2": "float32",
+        "observation.language.tokens": "int64",
+        "observation.language.attention_mask": "bool"
+      },
+      "module_output_dtypes": {
+        "state_proj": "float16",
+        "action_out_proj": "float16"
+      }
+    },
+    "raw_action_first": [
+      0.00011116266250610352,
+      -0.23025131225585938,
+      0.2942678928375244,
+      0.19252294301986694,
+      -0.4620036482810974,
+      0.4350823760032654,
+      -0.9497741460800171
+    ],
+    "post_action_first": [
+      0.06281886249780655,
+      -0.0002971068024635315,
+      0.04049629718065262,
+      0.008096025325357914,
+      -0.023644402623176575,
+      0.0286943931132555,
+      -0.9982439279556274
+    ],
+    "mae_vs_b0": 0.010168,
+    "max_abs_diff_vs_b0": 0.076699
+  }
+}

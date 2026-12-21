@@ -1,0 +1,124 @@
+{
+  "steps": 3000,
+  "sim_time_start": 0.002,
+  "sim_time_end": 6.0,
+  "joint_angle_min": [
+    -0.11751,
+    -0.11175,
+    -0.11763,
+    -1.69447,
+    -0.11749,
+    0.00068,
+    -0.90256
+  ],
+  "joint_angle_max": [
+    0.11758,
+    0.17983,
+    0.11738,
+    -0.00021,
+    0.11686,
+    1.6868,
+    -0.00023
+  ],
+  "joint_velocity_abs_max": [
+    0.25845,
+    0.91074,
+    0.9829,
+    8.2066,
+    0.82857,
+    6.3905,
+    4.03073
+  ],
+  "ee_position_start": [
+    0.088,
+    0.0,
+    0.926
+  ],
+  "ee_position_end": [
+    0.57874,
+    0.09902,
+    0.61653
+  ],
+  "step_timing": {
+    "count": 3000,
+    "mean_ms": 0.0541,
+    "p50_ms": 0.0413,
+    "p95_ms": 0.1278,
+    "max_ms": 0.3437,
+    "hz": 18470.81
+  },
+  "render_timing": {
+    "count": 300,
+    "mean_ms": 233.8097,
+    "p50_ms": 230.9041,
+    "p95_ms": 250.9157,
+    "max_ms": 558.2947,
+    "hz": 4.28
+  },
+  "model": "configs/franka_scene.xml",
+  "render_env": {
+    "MUJOCO_GL": "egl",
+    "EGL_PLATFORM": "surfaceless",
+    "DISPLAY": "<unset>"
+  },
+  "render_backend": "EGL surfaceless (Mesa software)",
+  "model_timestep_s": 0.002,
+  "video_frames": 300,
+  "video_fps": 50,
+  "video_path": "results/phase1/franka_motion.mp4",
+  "csv_path": "results/phase1/franka_demo_records.csv",
+  "joint_names": [
+    "joint1",
+    "joint2",
+    "joint3",
+    "joint4",
+    "joint5",
+    "joint6",
+    "joint7",
+    "finger_joint1",
+    "finger_joint2"
+  ],
+  "arm_joint_names": [
+    "joint1",
+    "joint2",
+    "joint3",
+    "joint4",
+    "joint5",
+    "joint6",
+    "joint7"
+  ],
+  "arm_ctrl_ranges": [
+    [
+      -2.8973,
+      2.8973
+    ],
+    [
+      -1.7628,
+      1.7628
+    ],
+    [
+      -2.8973,
+      2.8973
+    ],
+    [
+      -3.0718,
+      -0.0698
+    ],
+    [
+      -2.8973,
+      2.8973
+    ],
+    [
+      -0.0175,
+      3.7525
+    ],
+    [
+      -2.8973,
+      2.8973
+    ]
+  ],
+  "gripper_ctrl_range": [
+    0.0,
+    255.0
+  ]
+}

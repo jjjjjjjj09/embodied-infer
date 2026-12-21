@@ -1,0 +1,106 @@
+{
+  "reference": "B0 PyTorch GPU FP32 recreated via Day3 wrapper path",
+  "fp32_threshold_not_applied": true,
+  "comparisons": [
+    {
+      "name": "B3_vs_B0",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 0.09949493408203125,
+      "mean_abs_error": 0.006866263891504331,
+      "abs_error_p50": 0.005180239677429199,
+      "abs_error_p95": 0.019038459658622723,
+      "abs_error_p99": 0.028368545770645147,
+      "max_relative_error": 150.40925266903915,
+      "mean_relative_error": 0.018109532274616022,
+      "cosine_similarity": 0.9999976171651639,
+      "reference_has_nan": false,
+      "reference_has_inf": false,
+      "has_nan": false,
+      "has_inf": false,
+      "suggested_tolerance_informational": 0.119394,
+      "note": "\u672a\u5957\u7528 FP32 \u7684 1e-3 \u56fa\u5b9a\u9608\u503c\uff1b\u5efa\u8bae\u5bb9\u5dee\u4ec5\u7528\u4e8e\u8bb0\u5f55\uff0c\u6700\u7ec8\u9700\u7ed3\u5408\u95ed\u73af\u4efb\u52a1\u786e\u5b9a\u3002",
+      "empirical_assessment": "passed pragmatic screening: max_abs <= 0.12, mean_abs <= 0.01, cosine >= 0.9999",
+      "screening_passed": true
+    },
+    {
+      "name": "B4_vs_B0",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 0.09949493408203125,
+      "mean_abs_error": 0.006866263891504331,
+      "abs_error_p50": 0.005180239677429199,
+      "abs_error_p95": 0.019038459658622723,
+      "abs_error_p99": 0.028368545770645147,
+      "max_relative_error": 150.40925266903915,
+      "mean_relative_error": 0.018109532274616022,
+      "cosine_similarity": 0.9999976171651639,
+      "reference_has_nan": false,
+      "reference_has_inf": false,
+      "has_nan": false,
+      "has_inf": false,
+      "suggested_tolerance_informational": 0.119394,
+      "note": "\u672a\u5957\u7528 FP32 \u7684 1e-3 \u56fa\u5b9a\u9608\u503c\uff1b\u5efa\u8bae\u5bb9\u5dee\u4ec5\u7528\u4e8e\u8bb0\u5f55\uff0c\u6700\u7ec8\u9700\u7ed3\u5408\u95ed\u73af\u4efb\u52a1\u786e\u5b9a\u3002",
+      "empirical_assessment": "passed pragmatic screening: max_abs <= 0.12, mean_abs <= 0.01, cosine >= 0.9999",
+      "screening_passed": true
+    },
+    {
+      "name": "B5_vs_B0",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 18.1388943195343,
+      "mean_abs_error": 1.5513401077917743,
+      "abs_error_p50": 1.1539743542671204,
+      "abs_error_p95": 4.345671010017393,
+      "abs_error_p99": 6.9448058032989515,
+      "max_relative_error": 25843.156583629894,
+      "mean_relative_error": 4.442099027961977,
+      "cosine_similarity": 0.8871473980160584,
+      "reference_has_nan": false,
+      "reference_has_inf": false,
+      "has_nan": false,
+      "has_inf": false,
+      "suggested_tolerance_informational": 21.766673,
+      "note": "\u672a\u5957\u7528 FP32 \u7684 1e-3 \u56fa\u5b9a\u9608\u503c\uff1b\u5efa\u8bae\u5bb9\u5dee\u4ec5\u7528\u4e8e\u8bb0\u5f55\uff0c\u6700\u7ec8\u9700\u7ed3\u5408\u95ed\u73af\u4efb\u52a1\u786e\u5b9a\u3002",
+      "empirical_assessment": "failed screening: naive PyTorch FP16 changes position-id dtype and output distribution",
+      "screening_passed": false
+    }
+  ],
+  "tolerance_decision": {
+    "fp32_threshold_1e3_not_applied": true,
+    "pragmatic_screen": {
+      "max_abs_error": 0.12,
+      "mean_abs_error": 0.01,
+      "cosine_similarity": 0.9999,
+      "basis": "observe FP16 ONNX distribution: p99 abs error about 0.028 and max about 0.0995"
+    },
+    "warning": "\u6700\u7ec8\u5bb9\u5dee\u5fc5\u987b\u7531 LIBERO \u95ed\u73af\u6210\u529f\u7387\u548c policy \u8f93\u5165\u654f\u611f\u5ea6\u9a8c\u8bc1\uff0c\u4e0d\u53ef\u4ec5\u51ed token \u7ea7\u8bef\u5dee\u786e\u5b9a\u3002"
+  }
+}

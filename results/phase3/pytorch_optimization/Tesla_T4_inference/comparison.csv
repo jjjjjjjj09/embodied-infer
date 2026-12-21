@@ -1,0 +1,5 @@
+group,mean_gpu_ms,speedup_vs_b0,latency_reduction_pct,peak_allocated_gib,memory_reduction_pct
+B0_fp32_steps10,521.205,1.0,0.0,1.009,0.0
+B1_fp16_steps10,373.3144,1.3962,28.3747,0.911,9.7126
+B2_fp32_steps5,391.4712,1.3314,24.8911,1.011,-0.1982
+B3_fp16_steps5,235.8485,2.2099,54.7494,0.911,9.7126

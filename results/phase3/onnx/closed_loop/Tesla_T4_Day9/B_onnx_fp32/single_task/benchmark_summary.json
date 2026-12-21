@@ -1,0 +1,210 @@
+{
+  "group": "B_onnx_fp32",
+  "mode": "onnx_fp32",
+  "scope": "smoke",
+  "environment": {
+    "python": "/workspace/embodied_infer/.venv-ort-gpu/bin/python",
+    "platform": "Linux-6.6.117-45.14.1.tl4.x86_64-x86_64-with-glibc2.39",
+    "cuda_available": true,
+    "torch": "2.7.0+cu126",
+    "torch_cuda": "12.6",
+    "cudnn": 90501,
+    "vision_backend": "onnx_fp32",
+    "python_path_bridge": [
+      "/workspace/embodied_infer/.venv-vla/lib/python3.11/site-packages",
+      "/workspace/embodied_infer/third_party/LIBERO"
+    ],
+    "gpu": "Tesla T4",
+    "gpu_capability": [
+      7,
+      5
+    ],
+    "gpu_memory_gib": 14.56,
+    "lerobot": "0.4.4",
+    "mujoco": "2.3.3",
+    "robosuite": "1.4.0",
+    "onnxruntime": "1.24.1",
+    "onnxruntime_file": "/workspace/embodied_infer/.venv-ort-gpu/lib/python3.11/site-packages/onnxruntime/__init__.py",
+    "providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "nvidia_smi": "Tesla T4, 580.178.04, 15360, 3"
+  },
+  "config": {
+    "task_ids": [
+      8
+    ],
+    "seeds": [
+      1000
+    ],
+    "max_steps": 280,
+    "n_action_steps": 10,
+    "num_denoising_steps": 10,
+    "control_mode": "relative",
+    "precision": "fp16"
+  },
+  "model_load": {
+    "load_time_s": 16.388,
+    "model_path": "/workspace/embodied_infer/models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+    "policy_type": "smolvla",
+    "device": "cuda",
+    "precision": "fp16",
+    "autocast_enabled": true,
+    "n_action_steps": 10,
+    "num_steps": 10,
+    "denoising_steps_effective": 10,
+    "use_amp": true,
+    "vision_backend": "onnx_fp32",
+    "vision_model_path": "results/phase3/onnx/exported_models/vision_connector.onnx",
+    "native_vision_dtype": "torch.bfloat16",
+    "output_cast_to_native_dtype": true
+  },
+  "warmup": {
+    "first_infer_ms": 900.606,
+    "first_infer_wall_ms": 900.804,
+    "warmup_actions": 10
+  },
+  "numerical_validation": {
+    "native_dtype": "torch.bfloat16",
+    "deployed_dtype": "torch.bfloat16",
+    "native_shape": [
+      1,
+      64,
+      960
+    ],
+    "deployed_shape": [
+      1,
+      64,
+      960
+    ],
+    "mask_shape": [
+      1
+    ],
+    "mask_all_true": true,
+    "max_abs_error": 18.046875,
+    "mean_abs_error": 1.551207080297172,
+    "cosine_similarity": 0.8869924545288086,
+    "native_has_nan": false,
+    "native_has_inf": false,
+    "deployed_has_nan": false,
+    "deployed_has_inf": false,
+    "native_file": "/workspace/embodied_infer/results/phase3/onnx/closed_loop/Tesla_T4_Day9/B_onnx_fp32/numerical/native_visual.npy",
+    "deployed_file": "/workspace/embodied_infer/results/phase3/onnx/closed_loop/Tesla_T4_Day9/B_onnx_fp32/numerical/deployed_visual.npy"
+  },
+  "per_task": {
+    "8": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0,
+      "mean_steps": 113.0,
+      "timeouts": 0,
+      "exceptions": 0
+    }
+  },
+  "overall": {
+    "episodes": 1,
+    "successes": 1,
+    "success_rate": 1.0,
+    "mean_steps": 113.0,
+    "timeouts": 0,
+    "exceptions": 0,
+    "total_eval_s": 57.495,
+    "adapter_rejected": 0,
+    "action_dim_mismatch": 0,
+    "action_nan_inf": 0
+  },
+  "inference": {
+    "load_time_s": 16.388,
+    "first_infer_ms": 0.0,
+    "first_infer_wall_ms": 0.0,
+    "inference": {
+      "count": 12,
+      "mean_ms": 588.9365,
+      "p50_ms": 588.3987,
+      "p95_ms": 619.0709,
+      "p99_ms": 619.0709,
+      "max_ms": 619.0709,
+      "hz": 1.7
+    },
+    "inference_wall": {
+      "count": 12,
+      "mean_ms": 589.0947,
+      "p50_ms": 588.5457,
+      "p95_ms": 619.2088,
+      "p99_ms": 619.2088,
+      "max_ms": 619.2088,
+      "hz": 1.7
+    },
+    "precision_config": "fp16",
+    "autocast_enabled": true,
+    "autocast_dtype": "torch.float16",
+    "denoising_steps": 10,
+    "runtime_dtype_probe": {},
+    "preprocess": {
+      "count": 12,
+      "mean_ms": 1.5823,
+      "p50_ms": 1.537,
+      "p95_ms": 1.9472,
+      "p99_ms": 1.9472,
+      "max_ms": 1.9472,
+      "hz": 632.0
+    },
+    "postprocess": {
+      "count": 12,
+      "mean_ms": 0.425,
+      "p50_ms": 0.4076,
+      "p95_ms": 0.5279,
+      "p99_ms": 0.5279,
+      "max_ms": 0.5279,
+      "hz": 2352.83
+    },
+    "actions_per_infer": {
+      "count": 12,
+      "mean": 10.0,
+      "min": 10,
+      "max": 10
+    },
+    "gpu_memory": {
+      "available": true,
+      "device": "Tesla T4",
+      "allocated_gib": 0.871,
+      "reserved_gib": 1.041,
+      "peak_allocated_gib": 1.009,
+      "peak_reserved_gib": 1.041
+    },
+    "vision_backend": {
+      "mode": "onnx_fp32",
+      "model_path": "results/phase3/onnx/exported_models/vision_connector.onnx",
+      "session_providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "native_vision_dtype": "torch.bfloat16",
+      "output_cast_to_native_dtype": true,
+      "calls": 27,
+      "latency": {
+        "count": 27,
+        "mean_ms": 125.7933,
+        "p50_ms": 114.5539,
+        "p95_ms": 118.8825,
+        "p99_ms": 455.9366,
+        "max_ms": 455.9366,
+        "hz": 7.95
+      },
+      "output_shape": [
+        1,
+        64,
+        960
+      ],
+      "errors": []
+    }
+  },
+  "end_to_end": {
+    "model_call_mean_ms": 591.148,
+    "model_call_p95_ms": 621.281,
+    "episode_wall_mean_s": 40.042,
+    "env_step_mean_ms": 291.49
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "current_gpu": {
+    "query": "0, Tesla V100-SXM2-32GB, GPU-8ae1c385-583b-fb4c-ea69-0594d79ba3b4, 32768, 580.178.04, 7.0",
+    "name": "Tesla V100-SXM2-32GB",
+    "uuid": "GPU-8ae1c385-583b-fb4c-ea69-0594d79ba3b4",
+    "capability": [
+      7,
+      0
+    ],
+    "driver": "580.178.04"
+  },
+  "environments": {
+    "python": "3.11.1",
+    "torch": "2.7.0+cu126",
+    "cuda": "12.6",
+    "cudnn": 90501,
+    "onnxruntime": "1.24.1",
+    "tensorrt": "10.4.0",
+    "cpp_compiler": "g++ 13.3.0",
+    "cmake": "4.0.2"
+  },
+  "virtualenvs": [
+    ".venv",
+    ".venv-vla",
+    ".venv-ort-gpu",
+    ".venv-trt"
+  ],
+  "historical_gpu_used_in_phase2_3": {
+    "name": "Tesla T4",
+    "capability": [
+      7,
+      5
+    ],
+    "sources": [
+      "results/phase2/candidate/yutongzhu_smolvla_libero_spatial_only_10k_eval_Tesla_T4/environment_snapshot.json",
+      "results/phase3/onnx/gpu_benchmark/Tesla_T4_Day7/environment_snapshot.json",
+      "results/phase3/onnx/closed_loop/Tesla_T4_Day9/environment_snapshot.json"
+    ]
+  },
+  "gpu_used_in_phase4": {
+    "name": "Tesla V100-SXM2-32GB",
+    "sources": [
+      "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/environment_snapshot.json",
+      "results/phase4/cpp_deployment/Tesla_V100_SXM2_32GB_run01/environment_snapshot.json"
+    ]
+  },
+  "comparison_rule": "Do not compare speedups across Tesla T4 and Tesla V100 or across different I/O timing scopes.",
+  "model_artifacts": {
+    "fp32_onnx": "results/phase3/onnx/exported_models/vision_connector.onnx",
+    "fp16_onnx": "results/phase3/onnx/fp16/vision_connector_fp16_v5.onnx",
+    "trt_fp32_engine": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/engines/trt_fp32_from_fp32_onnx.engine"
+  }
+}

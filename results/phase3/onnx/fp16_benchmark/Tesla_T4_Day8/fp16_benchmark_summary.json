@@ -1,0 +1,290 @@
+{
+  "gpu": "Tesla T4",
+  "warmup_runs": 10,
+  "measured_runs": 50,
+  "reused_b1": {
+    "source": "results/phase3/onnx/gpu_benchmark/Tesla_T4_Day7/gpu_benchmark_summary.json",
+    "e2e_cpu_to_cpu": {
+      "runs": 50,
+      "mean_ms": 75.864,
+      "p50_ms": 75.8893,
+      "p95_ms": 76.3692,
+      "p99_ms": 76.7263,
+      "min_ms": 74.7901,
+      "max_ms": 76.8268,
+      "throughput_samples_per_s": 13.1815
+    },
+    "model_load_s": 0.5408,
+    "process_gpu_memory_mib": {
+      "after_load": 672.0,
+      "after_benchmark": 1194.0
+    },
+    "profiling": {
+      "profile_file": "results/phase3/onnx/gpu_benchmark/Tesla_T4_Day7/profile_b1_standard.json",
+      "node_event_count": 466,
+      "provider_distribution": {
+        "CUDAExecutionProvider": 466
+      },
+      "op_distribution": {
+        "Reshape": 148,
+        "Gemm": 72,
+        "Mul": 72,
+        "Transpose": 51,
+        "Add": 48,
+        "LayerNormalization": 24,
+        "MatMul": 13,
+        "FusedMatMul": 12,
+        "BiasSoftmax": 12,
+        "Tanh": 12,
+        "Conv": 1,
+        "SkipLayerNormalization": 1
+      },
+      "node_time_total_ms": 12.424,
+      "all_nodes_cuda": true,
+      "name": "b1_standard",
+      "session_providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "gpu_resident": false
+    }
+  },
+  "reused_b2b": {
+    "source": "results/phase3/onnx/gpu_benchmark/Tesla_T4_Day7/gpu_benchmark_summary.json",
+    "device_resident": {
+      "runs": 50,
+      "mean_ms": 75.9644,
+      "p50_ms": 75.7376,
+      "p95_ms": 77.2016,
+      "p99_ms": 78.2625,
+      "min_ms": 75.1013,
+      "max_ms": 78.9535,
+      "throughput_samples_per_s": 13.1641
+    },
+    "process_gpu_memory_mib": {
+      "after_load": 684.0,
+      "after_benchmark": 1196.0
+    }
+  },
+  "model_size": {
+    "fp32_mib": 374.88,
+    "fp16_mib": 187.58,
+    "ratio": 0.5004
+  },
+  "backends": {
+    "B5_pytorch_gpu_fp16": {
+      "description": "Day3 FP32 wrapper converted to FP16 in-place on CUDA",
+      "model_load_s": 23.2743,
+      "fp16_conversion_s": 0.0052,
+      "warmup_runs": 10,
+      "e2e_cpu_to_cpu": {
+        "runs": 50,
+        "mean_ms": 31.9781,
+        "p50_ms": 31.9905,
+        "p95_ms": 32.2441,
+        "p99_ms": 32.403,
+        "min_ms": 31.6291,
+        "max_ms": 32.5229,
+        "throughput_samples_per_s": 31.2714
+      },
+      "gpu_compute_cuda_event": {
+        "runs": 50,
+        "mean_ms": 30.6234,
+        "p50_ms": 30.6127,
+        "p95_ms": 30.8324,
+        "p99_ms": 30.9339,
+        "min_ms": 30.3035,
+        "max_ms": 31.0214,
+        "throughput_samples_per_s": 32.6548
+      },
+      "process_gpu_memory_mib": {
+        "after_load": 1488.0,
+        "after_benchmark": 1490.0
+      },
+      "torch_allocator": {
+        "allocated_mib": 212.46,
+        "reserved_mib": 1358.0,
+        "max_allocated_mib": 320.46,
+        "max_reserved_mib": 1358.0
+      },
+      "output_shape": [
+        1,
+        64,
+        960
+      ]
+    },
+    "B3_ort_gpu_fp16": {
+      "description": "FP32 external interface, internal FP16 CUDA EP session",
+      "model_load_s": 0.2917,
+      "session_load_s": 0.29149730410426855,
+      "session_providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "warmup_runs": 10,
+      "e2e_cpu_to_cpu": {
+        "runs": 50,
+        "mean_ms": 25.9655,
+        "p50_ms": 25.9821,
+        "p95_ms": 26.2121,
+        "p99_ms": 26.2319,
+        "min_ms": 25.4847,
+        "max_ms": 26.2471,
+        "throughput_samples_per_s": 38.5127
+      },
+      "process_gpu_memory_mib": {
+        "after_load": 418.0,
+        "after_benchmark": 686.0
+      },
+      "torch_allocator": {
+        "allocated_mib": 8.36,
+        "reserved_mib": 22.0,
+        "max_allocated_mib": 8.36,
+        "max_reserved_mib": 22.0
+      },
+      "output_shape": [
+        1,
+        64,
+        960
+      ],
+      "profiling": {
+        "profile_file": "results/phase3/onnx/fp16_benchmark/Tesla_T4_Day8/profile_b3_fp16_standard.json",
+        "node_event_count": 471,
+        "provider_distribution": {
+          "CUDAExecutionProvider": 471
+        },
+        "op_distribution": {
+          "Reshape": 148,
+          "Gemm": 72,
+          "Mul": 72,
+          "Transpose": 51,
+          "Add": 48,
+          "LayerNormalization": 24,
+          "MatMul": 13,
+          "FusedMatMul": 12,
+          "BiasSoftmax": 12,
+          "Tanh": 12,
+          "Cast": 3,
+          "Conv": 1,
+          "Sub": 1,
+          "Where": 1,
+          "SkipLayerNormalization": 1
+        },
+        "cast_node_count": 3,
+        "cast_transitions": {
+          "float_to_float16": 1,
+          "float16_to_bool": 1,
+          "float16_to_float": 1
+        },
+        "copy_like_event_count": 0,
+        "node_time_total_ms": 9.396,
+        "all_nodes_cuda": true,
+        "name": "b3_fp16_standard",
+        "model": "results/phase3/onnx/fp16/vision_connector_fp16_v5.onnx",
+        "session_providers": [
+          "CUDAExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "gpu_resident": false
+      }
+    },
+    "B4_ort_gpu_fp16_iobinding": {
+      "description": "GPU input/output pointers bound once; includes GPU\u2192GPU copy into bound buffer",
+      "model_load_s": 0.3948,
+      "session_load_s": 0.39246657490730286,
+      "warmup_runs": 10,
+      "device_resident": {
+        "runs": 50,
+        "mean_ms": 25.4667,
+        "p50_ms": 25.4615,
+        "p95_ms": 25.6635,
+        "p99_ms": 25.683,
+        "min_ms": 25.1693,
+        "max_ms": 25.6989,
+        "throughput_samples_per_s": 39.2669
+      },
+      "process_gpu_memory_mib": {
+        "after_load": 434.0,
+        "after_benchmark": 690.0
+      },
+      "torch_allocator": {
+        "allocated_mib": 14.59,
+        "reserved_mib": 22.0,
+        "max_allocated_mib": 14.59,
+        "max_reserved_mib": 22.0
+      },
+      "output_shape": [
+        1,
+        64,
+        960
+      ],
+      "profiling": {
+        "profile_file": "results/phase3/onnx/fp16_benchmark/Tesla_T4_Day8/profile_b4_fp16_gpu_binding.json",
+        "node_event_count": 471,
+        "provider_distribution": {
+          "CUDAExecutionProvider": 471
+        },
+        "op_distribution": {
+          "Reshape": 148,
+          "Gemm": 72,
+          "Mul": 72,
+          "Transpose": 51,
+          "Add": 48,
+          "LayerNormalization": 24,
+          "MatMul": 13,
+          "FusedMatMul": 12,
+          "BiasSoftmax": 12,
+          "Tanh": 12,
+          "Cast": 3,
+          "Conv": 1,
+          "Sub": 1,
+          "Where": 1,
+          "SkipLayerNormalization": 1
+        },
+        "cast_node_count": 3,
+        "cast_transitions": {
+          "float_to_float16": 1,
+          "float16_to_bool": 1,
+          "float16_to_float": 1
+        },
+        "copy_like_event_count": 0,
+        "node_time_total_ms": 9.791,
+        "all_nodes_cuda": true,
+        "name": "b4_fp16_gpu_binding",
+        "model": "results/phase3/onnx/fp16/vision_connector_fp16_v5.onnx",
+        "session_providers": [
+          "CUDAExecutionProvider",
+          "CPUExecutionProvider"
+        ],
+        "gpu_resident": true
+      }
+    }
+  },
+  "timing_scopes": {
+    "e2e_cpu_to_cpu": "CPU numpy \u8f93\u5165 \u2192 GPU \u2192 CPU numpy \u8f93\u51fa\uff1bB1/B3/B5 \u53ef\u6bd4\u8f83\u3002",
+    "device_resident": "\u8f93\u5165/\u8f93\u51fa\u5747\u5728 GPU\uff1bB4 \u4e0e Day7 B2B \u53ef\u6bd4\u8f83\uff0c\u4e0d\u80fd\u4e0e e2e \u76f4\u63a5\u6bd4\u8f83\u3002"
+  },
+  "reference": {
+    "backend": "B0 PyTorch GPU FP32",
+    "recreated_via": "Day3 wrapper conversion path, identical to Day7 B0",
+    "source_model": "models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+    "load_s": 23.2691,
+    "output_file": "results/phase3/onnx/fp16_benchmark/Tesla_T4_Day8/b0_reference_output.npy",
+    "shape": [
+      1,
+      64,
+      960
+    ]
+  },
+  "comparisons": {
+    "b3_vs_b1_e2e_speedup": 2.9217,
+    "b3_vs_b1_e2e_latency_change_percent": -65.77,
+    "b5_vs_b1_e2e_speedup": 2.3724,
+    "b5_vs_b1_e2e_latency_change_percent": -57.85,
+    "b4_vs_b2b_device_resident_speedup": 2.9829,
+    "b4_vs_b2b_device_resident_latency_change_percent": -66.48,
+    "note": "B3/B5 \u4e0e B1 \u540c\u4e3a CPU\u2192GPU\u2192CPU\uff1bB4 \u4e0e Day7 B2B \u540c\u4e3a\u8bbe\u5907\u9a7b\u7559\uff1b\u4e24\u79cd\u53e3\u5f84\u4e0d\u4ea4\u53c9\u6bd4\u8f83\u3002"
+  },
+  "all_nodes_cuda": true,
+  "numerical_finite": true
+}

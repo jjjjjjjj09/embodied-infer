@@ -1,0 +1,65 @@
+{
+  "requested_providers": [
+    "CUDAExecutionProvider"
+  ],
+  "session_get_providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "profiling_file": "results/phase3/onnx/gpu_smoke_test/profile_gpu_2026-12-14_20-07-05.json",
+  "profiled_node_event_count": 466,
+  "profiled_provider_distribution": {
+    "CUDAExecutionProvider": 466
+  },
+  "all_profiled_nodes_on_cuda": true,
+  "cpu_provider_node_count": 0,
+  "provider_assignment_evidence": "ORT profiling JSON \u4e2d\u6bcf\u4e2a Node \u4e8b\u4ef6\u7684 args.provider \u5747\u4e3a CUDAExecutionProvider\u3002",
+  "session_provider_note": "\u5373\u4f7f\u53ea\u8bf7\u6c42 CUDAExecutionProvider\uff0cORT 1.24.1 \u7684 get_providers() \u4ecd\u81ea\u52a8\u5217\u51fa CPUExecutionProvider\uff1b\u672c\u6b21\u4ee5 profiling \u7684\u9010\u8282\u70b9 provider \u5206\u914d\u4f5c\u4e3a\u5b9e\u9645\u6267\u884c\u8bc1\u636e\u3002",
+  "op_name_distribution": {
+    "Reshape": 148,
+    "Gemm": 72,
+    "Mul": 72,
+    "Transpose": 51,
+    "Add": 48,
+    "LayerNormalization": 24,
+    "MatMul": 13,
+    "FusedMatMul": 12,
+    "BiasSoftmax": 12,
+    "Tanh": 12,
+    "Conv": 1,
+    "SkipLayerNormalization": 1
+  },
+  "profiled_node_duration_total_ms": 239.357,
+  "first_nodes": [
+    {
+      "node_index": "0",
+      "op_name": "Conv",
+      "provider": "CUDAExecutionProvider",
+      "name": "/vision_model/embeddings/patch_embedding/Conv_kernel_time"
+    },
+    {
+      "node_index": "4",
+      "op_name": "Reshape",
+      "provider": "CUDAExecutionProvider",
+      "name": "/vision_model/embeddings/Reshape_kernel_time"
+    },
+    {
+      "node_index": "5",
+      "op_name": "Transpose",
+      "provider": "CUDAExecutionProvider",
+      "name": "/vision_model/embeddings/Transpose_kernel_time"
+    },
+    {
+      "node_index": "80",
+      "op_name": "Add",
+      "provider": "CUDAExecutionProvider",
+      "name": "/vision_model/embeddings/Add_2_kernel_time"
+    },
+    {
+      "node_index": "91",
+      "op_name": "LayerNormalization",
+      "provider": "CUDAExecutionProvider",
+      "name": "/vision_model/encoder/layers.0/layer_norm1/LayerNormalization_kernel_time"
+    }
+  ]
+}

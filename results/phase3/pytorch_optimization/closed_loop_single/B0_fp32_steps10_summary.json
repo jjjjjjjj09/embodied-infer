@@ -1,0 +1,198 @@
+{
+  "run_id": "yutongzhu_smolvla_libero_spatial_only_10k_eval_Tesla_T4_B0_fp32_steps10",
+  "environment": {
+    "platform": "Linux-6.6.117-45.14.1.tl4.x86_64-x86_64-with-glibc2.39",
+    "python": "3.11.1",
+    "torch": "2.7.0+cu126",
+    "cuda_available": true,
+    "gpu": "Tesla T4",
+    "gpu_capability": [
+      7,
+      5
+    ],
+    "gpu_memory_gib": 14.56,
+    "lerobot": "0.4.4",
+    "mujoco": "2.3.3",
+    "robosuite": "1.4.0",
+    "render": {
+      "MUJOCO_GL": "egl",
+      "EGL_PLATFORM": "surfaceless",
+      "GL_RENDERER": "Mesa llvmpipe (software)"
+    }
+  },
+  "config": {
+    "suite": "libero_spatial",
+    "task_ids": [
+      8
+    ],
+    "seeds": [
+      1000
+    ],
+    "image_size": 256,
+    "max_steps": 280,
+    "n_action_steps": 10,
+    "control_mode": "relative",
+    "repo_id": "yutongzhu/smolvla-libero-spatial-only-10k",
+    "precision": "fp32",
+    "num_denoising_steps": 10,
+    "group_name": "B0_fp32_steps10"
+  },
+  "model_load": {
+    "load_time_s": 15.932,
+    "model_path": "/workspace/embodied_infer/models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+    "policy_type": "smolvla",
+    "device": "cuda",
+    "precision": "fp32",
+    "autocast_enabled": false,
+    "n_action_steps": 10,
+    "num_steps": 10,
+    "denoising_steps_effective": 10,
+    "use_amp": false
+  },
+  "warmup": {
+    "first_infer_ms": 873.939,
+    "first_infer_wall_ms": 874.107,
+    "warmup_actions": 10
+  },
+  "per_task": {
+    "8": {
+      "episodes": 1,
+      "successes": 1,
+      "success_rate": 1.0,
+      "mean_steps": 101.0,
+      "mean_wall_s": 35.454,
+      "timeouts": 0,
+      "exceptions": 0,
+      "failure_types": []
+    }
+  },
+  "overall": {
+    "episodes": 1,
+    "successes": 1,
+    "success_rate": 1.0,
+    "mean_steps": 101.0,
+    "timeouts": 0,
+    "exceptions": 0,
+    "total_wall_s": 52.277
+  },
+  "inference": {
+    "load_time_s": 15.932,
+    "first_infer_ms": 873.939,
+    "first_infer_wall_ms": 874.107,
+    "inference": {
+      "count": 12,
+      "mean_ms": 660.9839,
+      "p50_ms": 642.1659,
+      "p95_ms": 873.9391,
+      "p99_ms": 873.9391,
+      "max_ms": 873.9391,
+      "hz": 1.51
+    },
+    "inference_wall": {
+      "count": 12,
+      "mean_ms": 661.1081,
+      "p50_ms": 642.2872,
+      "p95_ms": 874.1071,
+      "p99_ms": 874.1071,
+      "max_ms": 874.1071,
+      "hz": 1.51
+    },
+    "precision_config": "fp32",
+    "autocast_enabled": false,
+    "autocast_dtype": null,
+    "denoising_steps": 10,
+    "runtime_dtype_probe": {},
+    "preprocess": {
+      "count": 12,
+      "mean_ms": 3.0061,
+      "p50_ms": 1.5963,
+      "p95_ms": 18.4469,
+      "p99_ms": 18.4469,
+      "max_ms": 18.4469,
+      "hz": 332.66
+    },
+    "postprocess": {
+      "count": 12,
+      "mean_ms": 0.6635,
+      "p50_ms": 0.4285,
+      "p95_ms": 3.2021,
+      "p99_ms": 3.2021,
+      "max_ms": 3.2021,
+      "hz": 1507.06
+    },
+    "actions_per_infer": {
+      "count": 12,
+      "mean": 10.0,
+      "min": 10,
+      "max": 10
+    },
+    "gpu_memory": {
+      "available": true,
+      "device": "Tesla T4",
+      "allocated_gib": 0.871,
+      "reserved_gib": 1.037,
+      "peak_allocated_gib": 1.009,
+      "peak_reserved_gib": 1.037
+    }
+  },
+  "end_to_end": {
+    "model_call_ms": {
+      "count": 1,
+      "mean_ms": 643.8269,
+      "p50_ms": 643.8269,
+      "p95_ms": 643.8269,
+      "p99_ms": 643.8269,
+      "max_ms": 643.8269,
+      "hz": 1.55
+    },
+    "cached_action_ms": {
+      "count": 1,
+      "mean_ms": 0.008,
+      "p50_ms": 0.008,
+      "p95_ms": 0.008,
+      "p99_ms": 0.008,
+      "max_ms": 0.008,
+      "hz": 125000.0
+    },
+    "env_step_ms": {
+      "count": 1,
+      "mean_ms": 280.8227,
+      "p50_ms": 280.8227,
+      "p95_ms": 280.8227,
+      "p99_ms": 280.8227,
+      "max_ms": 280.8227,
+      "hz": 3.56
+    },
+    "episode_wall_ms": {
+      "count": 1,
+      "mean_ms": 35454.0,
+      "p50_ms": 35454.0,
+      "p95_ms": 35454.0,
+      "p99_ms": 35454.0,
+      "max_ms": 35454.0,
+      "hz": 0.03
+    },
+    "action_frequency_hz": {
+      "count": 1,
+      "mean": 2.849,
+      "min": 2.849,
+      "max": 2.849
+    },
+    "cumulative_ms": {
+      "model_call": 7082.096,
+      "cached_action": 0.716,
+      "env_step": 28363.095,
+      "video_capture": 5.036,
+      "video_encode": 253.021,
+      "total_wall": 35707.0
+    },
+    "cumulative_share_pct": {
+      "model_call": 19.834,
+      "cached_action": 0.002,
+      "env_step": 79.433,
+      "video_capture": 0.014,
+      "video_encode": 0.709
+    }
+  },
+  "wall_clock_total_s": 86.772
+}

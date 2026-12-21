@@ -1,0 +1,67 @@
+{
+  "current_gpu": "Tesla V100-SXM2-32GB",
+  "python_tests": {
+    "phase1_simulation": {
+      "env": ".venv",
+      "command": "pytest -q tests/test_simulation.py tests/test_franka.py",
+      "passed": 7,
+      "exit_ok": true
+    },
+    "phase2_vla": {
+      "env": ".venv-vla",
+      "command": "pytest -q tests/test_phase2.py tests/test_phase3.py",
+      "passed": 15,
+      "exit_ok": true
+    },
+    "onnx_runtime": {
+      "env": ".venv-ort-gpu",
+      "command": "pytest -q tests/test_phase3_onnx_gpu.py tests/test_phase3_onnx_fp16.py tests/test_phase3_onnx_closed_loop.py",
+      "passed": 20,
+      "exit_ok": true
+    },
+    "tensorrt_and_cpp": {
+      "env": ".venv-trt",
+      "command": "pytest -q tests/test_phase4_tensorrt.py tests/test_phase4_tensorrt_optimization.py tests/test_phase4_cpp_deployment.py",
+      "passed": 21,
+      "exit_ok": true
+    }
+  },
+  "cpp_tests": {
+    "ctest": {
+      "total": 3,
+      "passed": 3,
+      "exit_ok": true
+    }
+  },
+  "lightweight_real_inference": {
+    "onnx_gpu_vision": {
+      "exit_ok": true,
+      "shape": [
+        1,
+        64,
+        960
+      ]
+    },
+    "tensorrt_python": {
+      "exit_ok": true,
+      "shape": [
+        1,
+        64,
+        960
+      ]
+    },
+    "tensorrt_cpp": {
+      "exit_ok": true,
+      "shape": [
+        1,
+        64,
+        960
+      ]
+    }
+  },
+  "aggregate": {
+    "python_passed_across_environments": 63,
+    "cpp_passed": 3
+  },
+  "note": "Do not interpret aggregate as a total unique test count; suites were run in separate environments."
+}

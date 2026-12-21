@@ -1,0 +1,25 @@
+{
+  "venv": ".venv-trt",
+  "python": "3.11.1",
+  "strategy": "venv --system-site-packages, only install TensorRT in local venv",
+  "install_command": "pip install --extra-index-url https://pypi.nvidia.com 'tensorrt==10.4.0'",
+  "selected_version": "10.4.0",
+  "reason": "V100 SM70 support removed in TensorRT 10.5; CUDA 12 meta package selected",
+  "import_ok": true,
+  "builder_ok": true,
+  "onnx_parser_ok": true,
+  "cuda_ok": true,
+  "trtexec_available": false,
+  "existing_envs_untouched": [
+    ".venv",
+    ".venv-vla",
+    ".venv-ort-gpu"
+  ],
+  "packages": {
+    "pkg_tensorrt": "10.4.0",
+    "pkg_tensorrt-cu12": "10.4.0",
+    "pkg_tensorrt-cu12-libs": "10.4.0",
+    "pkg_tensorrt-cu12_bindings": "10.4.0",
+    "pkg_tensorrt-cu12_libs": "10.4.0"
+  }
+}

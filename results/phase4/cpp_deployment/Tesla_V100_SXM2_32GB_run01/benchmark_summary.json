@@ -1,0 +1,188 @@
+{
+  "gpu": "Tesla V100-SXM2-32GB",
+  "engine": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/engines/trt_fp32_from_fp32_onnx.engine",
+  "input": "results/phase4/cpp_deployment/Tesla_V100_SXM2_32GB_run01/input_pixel_values.bin",
+  "same_engine": true,
+  "same_input": true,
+  "warmup_runs": 10,
+  "measured_runs": 50,
+  "numerical_validation": {
+    "reference": "python_reference.npy",
+    "candidate": "cpp_output.bin",
+    "shape": [
+      1,
+      64,
+      960
+    ],
+    "dtype": "float32",
+    "max_abs_error": 0.0,
+    "mean_abs_error": 0.0,
+    "cosine_similarity": 1.0,
+    "has_nan": false,
+    "has_inf": false,
+    "threshold": {
+      "max_abs_error": 0.001,
+      "mean_abs_error": 0.0001,
+      "cosine_similarity": 0.999999,
+      "basis": "Phase4 Day2 pre-declared strict FP32 tolerance"
+    },
+    "passed": true
+  },
+  "B0_python_tensorrt_fp32": {
+    "backend": "Python TensorRT FP32",
+    "engine": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/engines/trt_fp32_from_fp32_onnx.engine",
+    "input": "results/phase4/cpp_deployment/Tesla_V100_SXM2_32GB_run01/input_pixel_values.bin",
+    "python": "3.11.1",
+    "torch": "2.7.0+cu126",
+    "cuda": "12.6",
+    "gpu": "Tesla V100-SXM2-32GB",
+    "warmup_runs": 10,
+    "measured_runs": 50,
+    "load_time_s": 0.5609,
+    "first_inference_s": 0.0749,
+    "first_e2e_s": 0.0224,
+    "first_resident_s": 0.0213,
+    "e2e_cpu_to_cpu": {
+      "latency": {
+        "runs": 50,
+        "mean_ms": 22.1311,
+        "p50_ms": 22.0987,
+        "p95_ms": 22.329,
+        "p99_ms": 22.4238,
+        "min_ms": 21.9684,
+        "max_ms": 22.4748,
+        "throughput_samples_per_s": 45.1853
+      },
+      "first_inference_ms": 22.3922,
+      "process_gpu_memory_mib": {
+        "after_load": null,
+        "after_benchmark": null
+      }
+    },
+    "device_resident": {
+      "latency": {
+        "runs": 50,
+        "mean_ms": 21.6066,
+        "p50_ms": 21.5012,
+        "p95_ms": 21.6817,
+        "p99_ms": 24.1364,
+        "min_ms": 21.3714,
+        "max_ms": 26.47,
+        "throughput_samples_per_s": 46.2821
+      },
+      "first_inference_ms": 21.2902,
+      "process_gpu_memory_mib": {
+        "after_load": null,
+        "after_benchmark": null
+      }
+    },
+    "output_shape": [
+      1,
+      64,
+      960
+    ],
+    "output_dtype": "float32",
+    "has_nan": false,
+    "has_inf": false
+  },
+  "B1_cpp_tensorrt_fp32": {
+    "backend": "C++ TensorRT FP32",
+    "engine": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/engines/trt_fp32_from_fp32_onnx.engine",
+    "input": "results/phase4/cpp_deployment/Tesla_V100_SXM2_32GB_run01/input_pixel_values.bin",
+    "mode": "both",
+    "warmup_runs": 10,
+    "measured_runs": 50,
+    "trt_version_int": "100400",
+    "input_read_ms": 4.68053,
+    "engine_load_ms": 588.83,
+    "memory_source": "nvidia-smi compute-apps for this process",
+    "e2e_cpu_to_cpu": {
+      "load_time_s": 0.58883,
+      "first_inference_ms": 71.950055,
+      "latency": {
+        "runs": 50,
+        "mean_ms": 22.09737,
+        "p50_ms": 21.937933,
+        "p95_ms": 22.949974,
+        "p99_ms": 23.261267,
+        "min_ms": 21.740356,
+        "max_ms": 23.345101,
+        "throughput_samples_per_s": 45.254254
+      },
+      "process_gpu_memory_mib": {
+        "after_load": -1.0,
+        "after_benchmark": -1.0
+      }
+    },
+    "device_resident": {
+      "load_time_s": 0.58883,
+      "first_inference_ms": 20.804436,
+      "latency": {
+        "runs": 50,
+        "mean_ms": 21.520401,
+        "p50_ms": 21.514167,
+        "p95_ms": 21.654126,
+        "p99_ms": 21.671972,
+        "min_ms": 21.401799,
+        "max_ms": 21.67644,
+        "throughput_samples_per_s": 46.467536
+      },
+      "process_gpu_memory_mib": {
+        "after_load": -1.0,
+        "after_benchmark": -1.0
+      }
+    }
+  },
+  "comparison": [
+    {
+      "scope": "e2e_cpu_to_cpu",
+      "python_mean_ms": 22.1311,
+      "cpp_mean_ms": 22.09737,
+      "python_p50_ms": 22.0987,
+      "cpp_p50_ms": 21.937933,
+      "python_p95_ms": 22.329,
+      "cpp_p95_ms": 22.949974,
+      "python_p99_ms": 22.4238,
+      "cpp_p99_ms": 23.261267,
+      "python_throughput": 45.1853,
+      "cpp_throughput": 45.254254,
+      "python_over_cpp_mean_speedup": 1.0015
+    },
+    {
+      "scope": "device_resident",
+      "python_mean_ms": 21.6066,
+      "cpp_mean_ms": 21.520401,
+      "python_p50_ms": 21.5012,
+      "cpp_p50_ms": 21.514167,
+      "python_p95_ms": 21.6817,
+      "cpp_p95_ms": 21.654126,
+      "python_p99_ms": 24.1364,
+      "cpp_p99_ms": 21.671972,
+      "python_throughput": 46.2821,
+      "cpp_throughput": 46.467536,
+      "python_over_cpp_mean_speedup": 1.004
+    }
+  ],
+  "gpu_memory_monitor": {
+    "cpp": {
+      "name": "C++ TensorRT FP32",
+      "returncode": 0,
+      "gpu_memory_before_mib": 0.0,
+      "gpu_memory_peak_mib": 903.0,
+      "gpu_memory_after_mib": 0.0,
+      "peak_delta_mib": 903.0,
+      "source": "nvidia-smi device memory.used; includes entire GPU process and other GPU activity"
+    },
+    "python": {
+      "name": "Python TensorRT FP32",
+      "returncode": 0,
+      "gpu_memory_before_mib": 0.0,
+      "gpu_memory_peak_mib": 957.0,
+      "gpu_memory_after_mib": 0.0,
+      "peak_delta_mib": 957.0,
+      "source": "nvidia-smi device memory.used; includes entire GPU process and other GPU activity"
+    }
+  },
+  "memory_note": "Per-process nvidia-smi query was unavailable in this container; device memory delta is reported separately and must not be interpreted as an exact single-process allocation.",
+  "conclusion": "C++ and Python invoke the same TensorRT engine/runtime; the value of this experiment is to demonstrate an independent C++ deployment path, not to claim a C++-specific CUDA kernel speedup."
+}

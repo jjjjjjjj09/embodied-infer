@@ -1,0 +1,18 @@
+{
+  "B0_fp32_steps10": {
+    "success": "videos/B0_fp32_steps10_success_task0_seed1000.mp4",
+    "failure": "videos/B0_fp32_steps10_failure_task0_seed1001.mp4"
+  },
+  "B1_fp16_steps10": {
+    "success": "videos/B1_fp16_steps10_success_task0_seed1000.mp4",
+    "failure": "videos/B1_fp16_steps10_failure_task0_seed1001.mp4"
+  },
+  "B2_fp32_steps5": {
+    "success": "videos/B2_fp32_steps5_success_task0_seed1000.mp4",
+    "failure": "videos/B2_fp32_steps5_failure_task0_seed1001.mp4"
+  },
+  "B3_fp16_steps5": {
+    "success": "videos/B3_fp16_steps5_success_task0_seed1000.mp4",
+    "failure": "videos/B3_fp16_steps5_failure_task0_seed1001.mp4"
+  }
+}

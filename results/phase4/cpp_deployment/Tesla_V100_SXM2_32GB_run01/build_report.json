@@ -1,0 +1,25 @@
+{
+  "compiler": "GNU 13.3.0",
+  "cmake": "4.0.2",
+  "standard": "C++17",
+  "build_type": "Release",
+  "build_dir": "cpp/build",
+  "targets": [
+    "trt_runtime",
+    "trt_infer",
+    "trt_runtime_tests"
+  ],
+  "configure_command": "cmake -S cpp -B cpp/build -DPROJECT_ROOT=/workspace/embodied_infer -DTEST_ENGINE=... -DTEST_INPUT=...",
+  "build_command": "cmake --build cpp/build -j2",
+  "result": "success",
+  "warnings": "TensorRT headers emit deprecated API warnings; no project compile errors",
+  "linkage": {
+    "tensorrt": ".venv-trt/lib/python3.11/site-packages/tensorrt_libs/libnvinfer.so.10",
+    "cudart": "/usr/local/cuda/lib64/libcudart.so",
+    "rpath": ".venv-trt/lib/python3.11/site-packages/tensorrt_libs and /usr/local/cuda/lib64"
+  },
+  "executables": [
+    "cpp/build/trt_infer",
+    "cpp/build/trt_runtime_tests"
+  ]
+}

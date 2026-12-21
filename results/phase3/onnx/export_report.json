@@ -1,0 +1,39 @@
+{
+  "model_path": "/workspace/embodied_infer/models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+  "exported_onnx": "results/phase3/onnx/exported_models/vision_connector.onnx",
+  "opset": 17,
+  "export_time_s": 6.986,
+  "onnx_checker_passed": true,
+  "onnx_file_size_mb": 374.88,
+  "input": {
+    "name": "pixel_values",
+    "shape": [
+      1,
+      3,
+      512,
+      512
+    ],
+    "dtype": "torch.float32",
+    "source": "results/phase3/pytorch_optimization/Tesla_T4_inference/reference_observation.pt",
+    "preprocessing": "LeRobot preprocessor + SmolVLAPolicy.prepare_images (resize 512, normalize [-1,1])"
+  },
+  "output": {
+    "name": "visual_tokens",
+    "shape": [
+      1,
+      64,
+      960
+    ],
+    "original_dtype": "torch.bfloat16",
+    "wrapper_dtype": "torch.float32",
+    "ort_dtype": "float32"
+  },
+  "original_vision_dtype": "torch.bfloat16",
+  "export_precision": "float32 copy of BF16 weights",
+  "original_model_modified": false,
+  "onnx_runtime_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "onnx_runtime_used": "CPUExecutionProvider"
+}

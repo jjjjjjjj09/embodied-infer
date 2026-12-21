@@ -1,0 +1,689 @@
+{
+  "day1_final_engine": {
+    "engine": "/workspace/embodied_infer/results/phase4/tensorrt_initial/Tesla_V100_SXM2_32GB_run01/engines/vision_connector.engine",
+    "profiling_verbosity": "ProfilingVerbosity.LAYER_NAMES_ONLY",
+    "num_layers": 149,
+    "precision_counts_available": false,
+    "reason": "Engine was built with LAYER_NAMES_ONLY profiling verbosity; Inspector only exposes layer names, not tensor dtypes or precision. No FP16/FP32 ratio claimed."
+  },
+  "strongly_typed_candidate": {
+    "name": "strongly_typed",
+    "engine": "/workspace/embodied_infer/results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/engines/trt_strongly_typed_fp16onnx.engine",
+    "profiling_verbosity": "ProfilingVerbosity.DETAILED",
+    "num_layers": 150,
+    "output_tensor_dtype_counts": {
+      "Bool": 1,
+      "Int64": 8,
+      "Half": 150,
+      "Int32": 3,
+      "Float": 6
+    },
+    "input_tensor_dtype_counts": {
+      "Bool": 2,
+      "Int64": 28,
+      "Float": 157,
+      "Half": 430,
+      "Int32": 3
+    },
+    "layer_type_counts": {
+      "gemm": 73,
+      "kgen": 65,
+      "TrainStation": 3,
+      "DeviceToShapeHost": 3,
+      "shape_call": 2,
+      "ShapeHostToDevice": 2,
+      "NonZero": 1,
+      "CaskConvolution": 1
+    },
+    "cast_or_reformat_like_layers": [
+      {
+        "name": "__myl_Cas_myl2_0",
+        "type": "kgen",
+        "inputs": [
+          "Float"
+        ],
+        "outputs": [
+          "Half"
+        ]
+      },
+      {
+        "name": "/vision_model/embeddings/Cast_1_output_0[DevicetoShapeHostCopy]",
+        "type": "DeviceToShapeHost",
+        "inputs": [
+          "Int64"
+        ],
+        "outputs": []
+      },
+      {
+        "name": "/vision_model/embeddings/Cast_output_0[DevicetoShapeHostCopy]",
+        "type": "DeviceToShapeHost",
+        "inputs": [
+          "Int64"
+        ],
+        "outputs": []
+      },
+      {
+        "name": "__myl_CasResRepIotCasAddDivMulMulResLtNotCas_myl11_1",
+        "type": "kgen",
+        "inputs": [
+          "Float",
+          "Float",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_CasResRepIotCasAddDivMulMulResLtNotCas_myl11_4",
+        "type": "kgen",
+        "inputs": [
+          "Float",
+          "Float",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_MulAddResCas_myl11_6",
+        "type": "kgen",
+        "inputs": [
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "__myl_RepResCasSliRepResConCas_myl11_7",
+        "type": "kgen",
+        "inputs": [
+          "Int32",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int32"
+        ]
+      },
+      {
+        "name": "__myl_Cas_myl11_134",
+        "type": "kgen",
+        "inputs": [
+          "Half"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      }
+    ],
+    "embedding_control_chain_layers": [
+      {
+        "name": "__myl_Mov_myl1_1",
+        "type": "kgen",
+        "inputs": [
+          "Bool"
+        ],
+        "outputs": [
+          "Bool"
+        ]
+      },
+      {
+        "name": "/vision_model/embeddings/Cast_1_output_0[DevicetoShapeHostCopy]",
+        "type": "DeviceToShapeHost",
+        "inputs": [
+          "Int64"
+        ],
+        "outputs": []
+      },
+      {
+        "name": "/vision_model/embeddings/Cast_output_0[DevicetoShapeHostCopy]",
+        "type": "DeviceToShapeHost",
+        "inputs": [
+          "Int64"
+        ],
+        "outputs": []
+      },
+      {
+        "name": "/vision_model/embeddings/NonZero",
+        "type": "NonZero",
+        "inputs": [
+          "Bool"
+        ],
+        "outputs": [
+          "Int32",
+          "Int32"
+        ]
+      },
+      {
+        "name": "/vision_model/embeddings/patch_embedding/Conv",
+        "type": "CaskConvolution",
+        "inputs": [
+          "Half"
+        ],
+        "outputs": [
+          "Half"
+        ]
+      },
+      {
+        "name": "/vision_model/embeddings/NonZero[size][DevicetoShapeHostCopy]",
+        "type": "DeviceToShapeHost",
+        "inputs": [
+          "Int32"
+        ],
+        "outputs": []
+      },
+      {
+        "name": "__myl_CasResRepIotCasAddDivMulMulResLtNotCas_myl11_1",
+        "type": "kgen",
+        "inputs": [
+          "Float",
+          "Float",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_Sum_myl11_2",
+        "type": "kgen",
+        "inputs": [
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_Mov_myl11_3",
+        "type": "kgen",
+        "inputs": [
+          "Float"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "__myl_CasResRepIotCasAddDivMulMulResLtNotCas_myl11_4",
+        "type": "kgen",
+        "inputs": [
+          "Float",
+          "Float",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_Sum_myl11_5",
+        "type": "kgen",
+        "inputs": [
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_MulAddResCas_myl11_6",
+        "type": "kgen",
+        "inputs": [
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "__myl_RepResCasSliRepResConCas_myl11_7",
+        "type": "kgen",
+        "inputs": [
+          "Int32",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int32"
+        ]
+      },
+      {
+        "name": "__myl_Sca_myl11_8",
+        "type": "kgen",
+        "inputs": [
+          "Float",
+          "Int32",
+          "Float",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "__myl_CasCasGat_myl11_9",
+        "type": "kgen",
+        "inputs": [
+          "Half",
+          "Float"
+        ],
+        "outputs": [
+          "Half"
+        ]
+      },
+      {
+        "name": "__myl_TraAdd_myl11_10",
+        "type": "kgen",
+        "inputs": [
+          "Half",
+          "Half"
+        ],
+        "outputs": [
+          "Half"
+        ]
+      }
+    ],
+    "caveat": "Inspector \u5c55\u793a\u878d\u5408\u540e\u5f20\u91cf dtype \u4e0e\u5c42\u7c7b\u578b\uff0c\u53ef\u7528\u4e8e\u5206\u6790\u7cbe\u5ea6\u8fb9\u754c\uff0c\u4f46\u4e0d\u80fd\u7b49\u540c CUDA kernel \u5185\u90e8\u7d2f\u52a0\u7cbe\u5ea6\u3002"
+  },
+  "obey_control_fp32_candidate": {
+    "name": "obey_control_fp32",
+    "engine": "/workspace/embodied_infer/results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/engines/trt_obey_control_fp32.engine",
+    "profiling_verbosity": "ProfilingVerbosity.DETAILED",
+    "num_layers": 151,
+    "output_tensor_dtype_counts": {
+      "Bool": 1,
+      "Int64": 8,
+      "Float": 9,
+      "Int32": 3,
+      "Half": 149
+    },
+    "input_tensor_dtype_counts": {
+      "Bool": 2,
+      "Int64": 28,
+      "Float": 159,
+      "Int32": 3,
+      "Half": 429
+    },
+    "layer_type_counts": {
+      "gemm": 73,
+      "kgen": 63,
+      "TrainStation": 3,
+      "DeviceToShapeHost": 3,
+      "shape_call": 2,
+      "ShapeHostToDevice": 2,
+      "Reformat": 2,
+      "NoOp": 1,
+      "NonZero": 1,
+      "CaskConvolution": 1
+    },
+    "cast_or_reformat_like_layers": [
+      {
+        "name": "day8_input_cast_fp32_to_fp16",
+        "type": "NoOp",
+        "inputs": [
+          "Float"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "/vision_model/embeddings/Cast_1_output_0[DevicetoShapeHostCopy]",
+        "type": "DeviceToShapeHost",
+        "inputs": [
+          "Int64"
+        ],
+        "outputs": []
+      },
+      {
+        "name": "/vision_model/embeddings/Cast_output_0[DevicetoShapeHostCopy]",
+        "type": "DeviceToShapeHost",
+        "inputs": [
+          "Int64"
+        ],
+        "outputs": []
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 3 to {ForeignNode[/vision_model/embeddings/Cast_4...day8_output_cast_fp16_to_fp32]}",
+        "type": "Reformat",
+        "inputs": [
+          "Float"
+        ],
+        "outputs": [
+          "Half"
+        ]
+      },
+      {
+        "name": "__myl_CasResIotCasAddCasCasDivMulMulCasResRepLtNotCas_myl12_1",
+        "type": "kgen",
+        "inputs": [
+          "Half",
+          "Int64",
+          "Float",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_CasResIotCasAddCasCasDivMulMulCasResRepLtNotCas_myl12_4",
+        "type": "kgen",
+        "inputs": [
+          "Half",
+          "Int64",
+          "Float",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_MulAddResCas_myl12_6",
+        "type": "kgen",
+        "inputs": [
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "__myl_RepResCasSliRepResConCas_myl12_7",
+        "type": "kgen",
+        "inputs": [
+          "Int32",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int32"
+        ]
+      },
+      {
+        "name": "__myl_TraCas_myl12_9",
+        "type": "kgen",
+        "inputs": [
+          "Half"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "__myl_Cas_myl12_133",
+        "type": "kgen",
+        "inputs": [
+          "Half"
+        ],
+        "outputs": [
+          "Half"
+        ]
+      },
+      {
+        "name": "Reformatting CopyNode for Output Tensor 0 to {ForeignNode[/vision_model/embeddings/Cast_4...day8_output_cast_fp16_to_fp32]}",
+        "type": "Reformat",
+        "inputs": [
+          "Half"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      }
+    ],
+    "embedding_control_chain_layers": [
+      {
+        "name": "__myl_Mov_myl1_1",
+        "type": "kgen",
+        "inputs": [
+          "Bool"
+        ],
+        "outputs": [
+          "Bool"
+        ]
+      },
+      {
+        "name": "/vision_model/embeddings/Cast_1_output_0[DevicetoShapeHostCopy]",
+        "type": "DeviceToShapeHost",
+        "inputs": [
+          "Int64"
+        ],
+        "outputs": []
+      },
+      {
+        "name": "/vision_model/embeddings/Cast_output_0[DevicetoShapeHostCopy]",
+        "type": "DeviceToShapeHost",
+        "inputs": [
+          "Int64"
+        ],
+        "outputs": []
+      },
+      {
+        "name": "/vision_model/embeddings/NonZero",
+        "type": "NonZero",
+        "inputs": [
+          "Bool"
+        ],
+        "outputs": [
+          "Int32",
+          "Int32"
+        ]
+      },
+      {
+        "name": "/vision_model/embeddings/patch_embedding/Conv",
+        "type": "CaskConvolution",
+        "inputs": [
+          "Float"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "/vision_model/embeddings/NonZero[size][DevicetoShapeHostCopy]",
+        "type": "DeviceToShapeHost",
+        "inputs": [
+          "Int32"
+        ],
+        "outputs": []
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 3 to {ForeignNode[/vision_model/embeddings/Cast_4...day8_output_cast_fp16_to_fp32]}",
+        "type": "Reformat",
+        "inputs": [
+          "Float"
+        ],
+        "outputs": [
+          "Half"
+        ]
+      },
+      {
+        "name": "__myl_CasResIotCasAddCasCasDivMulMulCasResRepLtNotCas_myl12_1",
+        "type": "kgen",
+        "inputs": [
+          "Half",
+          "Int64",
+          "Float",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_Sum_myl12_2",
+        "type": "kgen",
+        "inputs": [
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_Mov_myl12_3",
+        "type": "kgen",
+        "inputs": [
+          "Float"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "__myl_CasResIotCasAddCasCasDivMulMulCasResRepLtNotCas_myl12_4",
+        "type": "kgen",
+        "inputs": [
+          "Half",
+          "Int64",
+          "Float",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_Sum_myl12_5",
+        "type": "kgen",
+        "inputs": [
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int64"
+        ]
+      },
+      {
+        "name": "__myl_MulAddResCas_myl12_6",
+        "type": "kgen",
+        "inputs": [
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "__myl_RepResCasSliRepResConCas_myl12_7",
+        "type": "kgen",
+        "inputs": [
+          "Int32",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Int32"
+        ]
+      },
+      {
+        "name": "__myl_Sca_myl12_8",
+        "type": "kgen",
+        "inputs": [
+          "Float",
+          "Int32",
+          "Float",
+          "Int64",
+          "Int64"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "__myl_TraCas_myl12_9",
+        "type": "kgen",
+        "inputs": [
+          "Half"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      },
+      {
+        "name": "__myl_CasCasCasGatAddCasCasMeaSubMulMeaAddSqrDivMulCasMulAdd_myl12_10",
+        "type": "kgen",
+        "inputs": [
+          "Half",
+          "Half",
+          "Float",
+          "Float",
+          "Float"
+        ],
+        "outputs": [
+          "Half",
+          "Half"
+        ]
+      },
+      {
+        "name": "Reformatting CopyNode for Output Tensor 0 to {ForeignNode[/vision_model/embeddings/Cast_4...day8_output_cast_fp16_to_fp32]}",
+        "type": "Reformat",
+        "inputs": [
+          "Half"
+        ],
+        "outputs": [
+          "Float"
+        ]
+      }
+    ],
+    "caveat": "Inspector \u5c55\u793a\u878d\u5408\u540e\u5f20\u91cf dtype \u4e0e\u5c42\u7c7b\u578b\uff0c\u53ef\u7528\u4e8e\u5206\u6790\u7cbe\u5ea6\u8fb9\u754c\uff0c\u4f46\u4e0d\u80fd\u7b49\u540c CUDA kernel \u5185\u90e8\u7d2f\u52a0\u7cbe\u5ea6\u3002"
+  },
+  "conclusion": "Detailed profiling candidates expose tensor dtype boundaries. Day1 final engine cannot be quantitatively classified from Inspector."
+}

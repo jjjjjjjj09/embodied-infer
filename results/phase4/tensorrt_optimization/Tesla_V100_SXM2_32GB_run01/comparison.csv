@@ -1,0 +1,5 @@
+group,backend,artifact,artifact_size_bytes,e2e_mean_ms,e2e_p95_ms,e2e_p99_ms,resident_mean_ms,resident_p95_ms,resident_p99_ms,e2e_mem_after_load_mib,resident_mem_after_load_mib
+R0_ort_fp32,ort,results/phase3/onnx/exported_models/vision_connector.onnx,393087713,27.7135,27.8472,28.8112,26.817,26.939,27.0003,854.0,870.0
+R1_ort_fp16,ort,results/phase3/onnx/fp16/vision_connector_fp16_v5.onnx,196689629,10.8216,10.8501,10.9443,9.922,9.973,9.9847,598.0,610.0
+R2_trt_fp32,trt,results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/engines/trt_fp32_from_fp32_onnx.engine,393965756,22.1029,22.3427,22.9974,21.4286,21.5314,21.6031,900.0,922.0
+S1_trt_day1_fp32equiv,trt,results/phase4/tensorrt_initial/Tesla_V100_SXM2_32GB_run01/engines/vision_connector.engine,393970924,22.0613,22.1838,22.3472,21.6778,21.6307,25.7207,900.0,922.0

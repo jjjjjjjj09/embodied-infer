@@ -1,0 +1,85 @@
+{
+  "comparisons": [
+    {
+      "name": "bf16_original_vs_fp32_copy",
+      "a_shape": [
+        1,
+        64,
+        960
+      ],
+      "b_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 18.045148611068726,
+      "mean_abs_error": 1.551200587917409,
+      "a_has_nan": false,
+      "a_has_inf": false,
+      "b_has_nan": false,
+      "b_has_inf": false
+    },
+    {
+      "name": "fp32_pytorch_vs_ort_cpu",
+      "a_shape": [
+        1,
+        64,
+        960
+      ],
+      "b_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 9.1552734375e-05,
+      "mean_abs_error": 7.650488271337963e-06,
+      "a_has_nan": false,
+      "a_has_inf": false,
+      "b_has_nan": false,
+      "b_has_inf": false
+    },
+    {
+      "name": "bf16_original_vs_ort_cpu",
+      "a_shape": [
+        1,
+        64,
+        960
+      ],
+      "b_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 18.045167684555054,
+      "mean_abs_error": 1.5512004518015639,
+      "a_has_nan": false,
+      "a_has_inf": false,
+      "b_has_nan": false,
+      "b_has_inf": false
+    }
+  ],
+  "onnx_checker_passed": true,
+  "note": "CPU \u7ed3\u679c\u4ec5\u7528\u4e8e\u6570\u503c\u9a8c\u8bc1\uff0c\u4e0d\u4ee3\u8868 GPU \u52a0\u901f\u3002",
+  "conversion_diagnosis": {
+    "bf16_gpu_vs_fp32_gpu": {
+      "max_abs_error": 18.04514193534851,
+      "mean_abs_error": 1.5512005194608265
+    },
+    "bf16_gpu_vs_fp32_cpu": {
+      "max_abs_error": 18.045148849487305,
+      "mean_abs_error": 1.551200460747043
+    },
+    "fp32_cpu_vs_fp32_gpu": {
+      "max_abs_error": 0.0001419,
+      "mean_abs_error": null
+    },
+    "plain_fp32_copy_vs_wrapper": {
+      "max_abs_error": 5.340576171875e-05,
+      "mean_abs_error": 4.131661629950637e-06
+    },
+    "conclusion": "\u5927\u5dee\u5f02\u6765\u81ea BF16->FP32 \u6743\u91cd/\u8ba1\u7b97\u7cbe\u5ea6\u8f6c\u6362\uff0c\u4e0d\u662f ONNX \u5bfc\u51fa\u3001CPU/GPU \u6216 wrapper \u7d22\u5f15\u5904\u7406\u3002\u539f\u59cb\u89c6\u89c9\u6a21\u5757 attention \u5b9e\u73b0\u4e3a sdpa\u3002"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "B0_fp32_steps10": {
+    "success_rate": 1.0,
+    "mean_steps": 101.0,
+    "inference_mean_ms": 660.9839,
+    "speedup_vs_b0": 1.0,
+    "control_hz": 2.849,
+    "total_wall_s": 86.772
+  },
+  "B1_fp16_steps10": {
+    "success_rate": 1.0,
+    "mean_steps": 97.0,
+    "inference_mean_ms": 459.336,
+    "speedup_vs_b0": 1.439,
+    "control_hz": 3.081,
+    "total_wall_s": 79.584
+  },
+  "B2_fp32_steps5": {
+    "success_rate": 0.0,
+    "mean_steps": 280.0,
+    "inference_mean_ms": 493.145,
+    "speedup_vs_b0": 1.3403,
+    "control_hz": 3.02,
+    "total_wall_s": 142.362
+  },
+  "B3_fp16_steps5": {
+    "success_rate": 1.0,
+    "mean_steps": 98.0,
+    "inference_mean_ms": 277.8279,
+    "speedup_vs_b0": 2.3791,
+    "control_hz": 3.251,
+    "total_wall_s": 79.257
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "path": "trt_fp32_from_fp32_onnx",
+  "onnx": "results/phase3/onnx/exported_models/vision_connector.onnx",
+  "onnx_sha256": "45d1aa3375f282582b58e31e855decf6a4b732f9092120decd5f7afff0d5ebf4",
+  "engine": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/engines/trt_fp32_from_fp32_onnx.engine",
+  "parse_ok": true,
+  "parse_time_s": 0.7352,
+  "build_time_s": 5.466,
+  "parse_errors": [],
+  "engine_size_bytes": 393965756,
+  "fp16_flag": false,
+  "profiling_verbosity": "ProfilingVerbosity.DETAILED",
+  "io": [
+    {
+      "name": "pixel_values",
+      "mode": "TensorIOMode.INPUT",
+      "dtype": "DataType.FLOAT",
+      "shape": [
+        1,
+        3,
+        512,
+        512
+      ]
+    },
+    {
+      "name": "visual_tokens",
+      "mode": "TensorIOMode.OUTPUT",
+      "dtype": "DataType.FLOAT",
+      "shape": [
+        1,
+        64,
+        960
+      ]
+    }
+  ]
+}

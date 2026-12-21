@@ -1,0 +1,82 @@
+[
+  {
+    "profile_file": "results/phase3/onnx/fp16_benchmark/Tesla_T4_Day8/profile_b3_fp16_standard.json",
+    "node_event_count": 471,
+    "provider_distribution": {
+      "CUDAExecutionProvider": 471
+    },
+    "op_distribution": {
+      "Reshape": 148,
+      "Gemm": 72,
+      "Mul": 72,
+      "Transpose": 51,
+      "Add": 48,
+      "LayerNormalization": 24,
+      "MatMul": 13,
+      "FusedMatMul": 12,
+      "BiasSoftmax": 12,
+      "Tanh": 12,
+      "Cast": 3,
+      "Conv": 1,
+      "Sub": 1,
+      "Where": 1,
+      "SkipLayerNormalization": 1
+    },
+    "cast_node_count": 3,
+    "cast_transitions": {
+      "float_to_float16": 1,
+      "float16_to_bool": 1,
+      "float16_to_float": 1
+    },
+    "copy_like_event_count": 0,
+    "node_time_total_ms": 9.396,
+    "all_nodes_cuda": true,
+    "name": "b3_fp16_standard",
+    "model": "results/phase3/onnx/fp16/vision_connector_fp16_v5.onnx",
+    "session_providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "gpu_resident": false
+  },
+  {
+    "profile_file": "results/phase3/onnx/fp16_benchmark/Tesla_T4_Day8/profile_b4_fp16_gpu_binding.json",
+    "node_event_count": 471,
+    "provider_distribution": {
+      "CUDAExecutionProvider": 471
+    },
+    "op_distribution": {
+      "Reshape": 148,
+      "Gemm": 72,
+      "Mul": 72,
+      "Transpose": 51,
+      "Add": 48,
+      "LayerNormalization": 24,
+      "MatMul": 13,
+      "FusedMatMul": 12,
+      "BiasSoftmax": 12,
+      "Tanh": 12,
+      "Cast": 3,
+      "Conv": 1,
+      "Sub": 1,
+      "Where": 1,
+      "SkipLayerNormalization": 1
+    },
+    "cast_node_count": 3,
+    "cast_transitions": {
+      "float_to_float16": 1,
+      "float16_to_bool": 1,
+      "float16_to_float": 1
+    },
+    "copy_like_event_count": 0,
+    "node_time_total_ms": 9.791,
+    "all_nodes_cuda": true,
+    "name": "b4_fp16_gpu_binding",
+    "model": "results/phase3/onnx/fp16/vision_connector_fp16_v5.onnx",
+    "session_providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "gpu_resident": true
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "reference": "python_reference.npy",
+  "candidate": "cpp_output.bin",
+  "shape": [
+    1,
+    64,
+    960
+  ],
+  "dtype": "float32",
+  "max_abs_error": 0.0,
+  "mean_abs_error": 0.0,
+  "cosine_similarity": 1.0,
+  "has_nan": false,
+  "has_inf": false,
+  "threshold": {
+    "max_abs_error": 0.001,
+    "mean_abs_error": 0.0001,
+    "cosine_similarity": 0.999999,
+    "basis": "Phase4 Day2 pre-declared strict FP32 tolerance"
+  },
+  "passed": true
+}

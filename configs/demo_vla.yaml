@@ -1,0 +1,19 @@
+env:
+  suite: libero_spatial
+  task_id: 8
+  task_ids: [0, 2, 8]
+  image_size: 256
+  max_steps: 280
+  control_mode: relative
+  num_steps_wait: 10
+model:
+  repo_id: yutongzhu/smolvla-libero-spatial-only-10k
+  path: models/yutongzhu_smolvla_libero_spatial_only_10k_eval
+  device: cuda
+  n_action_steps: 10
+benchmark:
+  episodes_per_task: 1
+  seeds: [1000]
+  render_every: 1
+output:
+  results_dir: results/final_summary/demo_runs/phase2

@@ -1,0 +1,40 @@
+{
+  "gpu_constraint": "all experiments must run on the same GPU; if GPU changes, rebuild and do not compare across GPUs",
+  "warmup_runs": 10,
+  "measured_runs": 50,
+  "batch_size": 1,
+  "input": "/workspace/embodied_infer/results/phase3/onnx/benchmark/input_pixel_values.npy",
+  "input_shape": [
+    1,
+    3,
+    512,
+    512
+  ],
+  "output_shape": [
+    1,
+    64,
+    960
+  ],
+  "thresholds": {
+    "fp16_visual_feature_screen": {
+      "max_abs_error": 0.12,
+      "mean_abs_error": 0.01,
+      "cosine_similarity": 0.9999,
+      "basis": "Day1 pre-declared; engineering screening only"
+    },
+    "fp32_exact_path": {
+      "max_abs_error": 0.001,
+      "mean_abs_error": 0.0001,
+      "cosine_similarity": 0.999999,
+      "basis": "strict predeclared tolerance for same FP32 numerical path"
+    }
+  },
+  "groups": [
+    "R0_ort_fp32",
+    "R1_ort_fp16",
+    "R2_trt_fp32",
+    "R3_trt_mixed_best_if_valid"
+  ],
+  "day1_supplement": "Day1 FP16-ONNX-derived FP32-equivalent engine retained as supplement, not equal to R2",
+  "stop_condition": "max 60 minutes mixed-precision troubleshooting; no plugin, no INT8, no large subgraph split"
+}

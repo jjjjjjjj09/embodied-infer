@@ -1,0 +1,20 @@
+[
+  {
+    "backend": "egl",
+    "ok": true,
+    "stdout": "OK (32, 32, 3) 119.3203125",
+    "stderr": "e 138, in __del__\n  File \"/workspace/embodied_infer/.venv/lib/python3.11/site-packages/mujoco/egl/__init__.py\", line 133, in free\n  File \"/workspace/embodied_infer/.venv/lib/python3.11/site-packages/OpenGL/error.py\", line 230, in glCheckError\nOpenGL.raw.EGL._errors.EGLError: <exception str() failed>"
+  },
+  {
+    "backend": "osmesa",
+    "ok": false,
+    "stdout": "",
+    "stderr": "rors\n  File \"/workspace/embodied_infer/.venv/lib/python3.11/site-packages/OpenGL/raw/GL/_errors.py\", line 4, in <module>\n    _error_checker = _ErrorChecker( _p, _p.GL.glGetError )\n                                        ^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'glGetError'"
+  },
+  {
+    "backend": "glfw",
+    "ok": false,
+    "stdout": "",
+    "stderr": "1/site-packages/mujoco/renderer.py\", line 337, in __del__\n    self.close()\n  File \"/workspace/embodied_infer/.venv/lib/python3.11/site-packages/mujoco/renderer.py\", line 325, in close\n    if self._mjr_context:\n       ^^^^^^^^^^^^^^^^^\nAttributeError: 'Renderer' object has no attribute '_mjr_context'"
+  }
+]

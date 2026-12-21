@@ -1,0 +1,62 @@
+{
+  "task_id": 8,
+  "seed": 1000,
+  "success": true,
+  "failure_type": null,
+  "error": null,
+  "steps": 98,
+  "sim_time_s": 0.196,
+  "wall_time_s": 30.147,
+  "total_wall_s": 30.425,
+  "action_frequency_hz": 3.251,
+  "reward": 1.0,
+  "policy_ms": {
+    "count": 98,
+    "mean_ms": 28.5382,
+    "p50_ms": 0.0078,
+    "p95_ms": 279.1277,
+    "p99_ms": 304.3039,
+    "max_ms": 304.3039,
+    "hz": 35.04
+  },
+  "model_calls": 10,
+  "cached_action_steps": 88,
+  "model_call_ms": {
+    "count": 10,
+    "mean_ms": 279.6037,
+    "p50_ms": 277.2885,
+    "p95_ms": 304.3039,
+    "p99_ms": 304.3039,
+    "max_ms": 304.3039,
+    "hz": 3.58
+  },
+  "cached_action_ms": {
+    "count": 88,
+    "mean_ms": 0.0081,
+    "p50_ms": 0.0077,
+    "p95_ms": 0.0088,
+    "p99_ms": 0.0276,
+    "max_ms": 0.0276,
+    "hz": 124083.47
+  },
+  "env_step_ms": {
+    "count": 98,
+    "mean_ms": 279.0029,
+    "p50_ms": 271.3719,
+    "p95_ms": 331.0165,
+    "p99_ms": 385.3411,
+    "max_ms": 385.3411,
+    "hz": 3.58
+  },
+  "cumulative_ms": {
+    "policy": 2796.746,
+    "model_call": 2796.037,
+    "cached_action": 0.709,
+    "env_step": 27342.287,
+    "video_capture": 5.806,
+    "video_encode": 277.882
+  },
+  "video_frames": 98,
+  "video_path": "task_8/episode_00/episode.mp4",
+  "steps_csv": "task_8/episode_00/steps.csv"
+}

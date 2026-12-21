@@ -1,0 +1,60 @@
+{
+  "load_time_s": 16.724,
+  "first_infer_ms": 481.057,
+  "first_infer_wall_ms": 481.218,
+  "inference": {
+    "count": 147,
+    "mean_ms": 492.5706,
+    "p50_ms": 493.247,
+    "p95_ms": 523.3538,
+    "p99_ms": 546.943,
+    "max_ms": 568.882,
+    "hz": 2.03
+  },
+  "inference_wall": {
+    "count": 147,
+    "mean_ms": 492.7052,
+    "p50_ms": 493.3627,
+    "p95_ms": 523.4754,
+    "p99_ms": 547.0764,
+    "max_ms": 569.0421,
+    "hz": 2.03
+  },
+  "precision_config": "fp32",
+  "autocast_enabled": false,
+  "autocast_dtype": null,
+  "denoising_steps": 5,
+  "runtime_dtype_probe": {},
+  "preprocess": {
+    "count": 147,
+    "mean_ms": 1.6875,
+    "p50_ms": 1.5853,
+    "p95_ms": 2.1069,
+    "p99_ms": 4.884,
+    "max_ms": 5.0281,
+    "hz": 592.59
+  },
+  "postprocess": {
+    "count": 146,
+    "mean_ms": 0.4818,
+    "p50_ms": 0.4381,
+    "p95_ms": 0.5987,
+    "p99_ms": 0.6418,
+    "max_ms": 4.1501,
+    "hz": 2075.43
+  },
+  "actions_per_infer": {
+    "count": 146,
+    "mean": 10.0,
+    "min": 10,
+    "max": 10
+  },
+  "gpu_memory": {
+    "available": true,
+    "device": "Tesla T4",
+    "allocated_gib": 0.872,
+    "reserved_gib": 1.037,
+    "peak_allocated_gib": 1.009,
+    "peak_reserved_gib": 1.037
+  }
+}

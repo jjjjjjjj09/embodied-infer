@@ -1,0 +1,20 @@
+{
+  "cpp": {
+    "name": "C++ TensorRT FP32",
+    "returncode": 0,
+    "gpu_memory_before_mib": 0.0,
+    "gpu_memory_peak_mib": 903.0,
+    "gpu_memory_after_mib": 0.0,
+    "peak_delta_mib": 903.0,
+    "source": "nvidia-smi device memory.used; includes entire GPU process and other GPU activity"
+  },
+  "python": {
+    "name": "Python TensorRT FP32",
+    "returncode": 0,
+    "gpu_memory_before_mib": 0.0,
+    "gpu_memory_peak_mib": 957.0,
+    "gpu_memory_after_mib": 0.0,
+    "peak_delta_mib": 957.0,
+    "source": "nvidia-smi device memory.used; includes entire GPU process and other GPU activity"
+  }
+}

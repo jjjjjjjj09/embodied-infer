@@ -1,0 +1,30 @@
+{
+  "reference": "native PyTorch vision frontend on same real observation",
+  "comparison": {
+    "native_dtype": "torch.bfloat16",
+    "deployed_dtype": "torch.bfloat16",
+    "native_shape": [
+      1,
+      64,
+      960
+    ],
+    "deployed_shape": [
+      1,
+      64,
+      960
+    ],
+    "mask_shape": [
+      1
+    ],
+    "mask_all_true": true,
+    "max_abs_error": 18.046875,
+    "mean_abs_error": 1.551207080297172,
+    "cosine_similarity": 0.8869924545288086,
+    "native_has_nan": false,
+    "native_has_inf": false,
+    "deployed_has_nan": false,
+    "deployed_has_inf": false,
+    "native_file": "/workspace/embodied_infer/results/phase3/onnx/closed_loop/Tesla_T4_Day9/B_onnx_fp32/numerical/native_visual.npy",
+    "deployed_file": "/workspace/embodied_infer/results/phase3/onnx/closed_loop/Tesla_T4_Day9/B_onnx_fp32/numerical/deployed_visual.npy"
+  }
+}

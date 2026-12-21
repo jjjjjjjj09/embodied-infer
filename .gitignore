@@ -1,0 +1,55 @@
+# Virtual environments
+.venv/
+.venv-vla/
+.venv-ort-gpu/
+.venv-trt/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# C++ build artifacts
+cpp/build/
+cmake-build-*/
+*.o
+*.a
+*.so
+
+# Large model weights and generated artifacts
+models/**/*.safetensors
+models/**/*.pth
+models/**/*.bin
+models/**/.cache/
+*.onnx
+*.engine
+*.trt
+*.plan
+
+# Large / temporary experiment outputs
+results/**/*.mp4
+results/**/*.webm
+results/**/*.log
+results/**/profile_*.json
+results/**/nvidia_nsight_*.nsys-rep
+*.tmp
+*.temp
+
+# Third-party repositories and SDK headers; keep only references in docs
+third_party/LIBERO/
+third_party/mujoco_menagerie/
+third_party/tensorrt_sdk/include/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+credentials*

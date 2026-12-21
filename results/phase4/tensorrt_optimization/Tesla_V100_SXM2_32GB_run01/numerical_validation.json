@@ -1,0 +1,174 @@
+{
+  "pre_declared_thresholds": {
+    "fp16_visual_feature_screen": {
+      "max_abs_error": 0.12,
+      "mean_abs_error": 0.01,
+      "cosine_similarity": 0.9999,
+      "basis": "Day1 pre-declared; engineering screening only"
+    },
+    "fp32_exact_path": {
+      "max_abs_error": 0.001,
+      "mean_abs_error": 0.0001,
+      "cosine_similarity": 0.999999,
+      "basis": "strict predeclared tolerance for same FP32 numerical path"
+    }
+  },
+  "comparisons": [
+    {
+      "name": "R0_vs_R0_reference",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "output_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "cosine_similarity": 1.0,
+      "has_nan": false,
+      "has_inf": false,
+      "threshold": {
+        "max_abs_error": 0.001,
+        "mean_abs_error": 0.0001,
+        "cosine_similarity": 0.999999,
+        "basis": "strict predeclared tolerance for same FP32 numerical path"
+      },
+      "passed": true
+    },
+    {
+      "name": "R1_vs_R1_reference",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "output_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0,
+      "cosine_similarity": 1.0,
+      "has_nan": false,
+      "has_inf": false,
+      "threshold": {
+        "max_abs_error": 0.12,
+        "mean_abs_error": 0.01,
+        "cosine_similarity": 0.9999,
+        "basis": "Day1 pre-declared; engineering screening only"
+      },
+      "passed": true
+    },
+    {
+      "name": "R2_trt_fp32_vs_R0_ort_fp32",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "output_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 8.392333984375e-05,
+      "mean_abs_error": 6.4739857407403175e-06,
+      "cosine_similarity": 1.0,
+      "has_nan": false,
+      "has_inf": false,
+      "threshold": {
+        "max_abs_error": 0.001,
+        "mean_abs_error": 0.0001,
+        "cosine_similarity": 0.999999,
+        "basis": "strict predeclared tolerance for same FP32 numerical path"
+      },
+      "passed": true
+    },
+    {
+      "name": "S1_trt_day1_fp32equiv_vs_R1_ort_fp16",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "output_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 0.0994720458984375,
+      "mean_abs_error": 0.006688372787471053,
+      "cosine_similarity": 0.9999972581863403,
+      "has_nan": false,
+      "has_inf": false,
+      "threshold": {
+        "max_abs_error": 0.12,
+        "mean_abs_error": 0.01,
+        "cosine_similarity": 0.9999,
+        "basis": "Day1 pre-declared; engineering screening only"
+      },
+      "passed": true
+    },
+    {
+      "name": "trt_strongly_typed_fp16onnx_vs_R1_ort_fp16",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "output_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 0.453125,
+      "mean_abs_error": 0.030752701315213925,
+      "cosine_similarity": 0.9999480843544006,
+      "has_nan": false,
+      "has_inf": false,
+      "threshold": {
+        "max_abs_error": 0.12,
+        "mean_abs_error": 0.01,
+        "cosine_similarity": 0.9999,
+        "basis": "Day1 pre-declared; engineering screening only"
+      },
+      "passed": false
+    },
+    {
+      "name": "trt_obey_control_fp32_vs_R1_ort_fp16",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "output_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 18.208984375,
+      "mean_abs_error": 1.549921419972088,
+      "cosine_similarity": 0.887119472026825,
+      "has_nan": false,
+      "has_inf": false,
+      "threshold": {
+        "max_abs_error": 0.12,
+        "mean_abs_error": 0.01,
+        "cosine_similarity": 0.9999,
+        "basis": "Day1 pre-declared; engineering screening only"
+      },
+      "passed": false
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "model": "results/phase3/onnx/exported_models/vision_connector.onnx",
+  "input_file": "results/phase3/onnx/benchmark/input_pixel_values.npy",
+  "input_shape": [
+    1,
+    3,
+    512,
+    512
+  ],
+  "input_dtype": "float32",
+  "requested_providers": [
+    "CUDAExecutionProvider"
+  ],
+  "session_providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "session_load_s": 0.954089,
+  "inference_wall_time_s": 0.24717,
+  "inference_wall_time_ms": 247.17,
+  "synchronization": "torch.cuda.synchronize() after session.run",
+  "output_shape": [
+    1,
+    64,
+    960
+  ],
+  "output_dtype": "float32",
+  "shape_expected": [
+    1,
+    64,
+    960
+  ],
+  "shape_matches": true,
+  "nan_count": 0,
+  "inf_count": 0,
+  "finite_output": true,
+  "output_stats": {
+    "min": -73.71113586425781,
+    "max": 29.274816513061523,
+    "mean": -0.22622868418693542,
+    "std": 4.219042778015137
+  },
+  "gpu_memory": {
+    "baseline_after_torch_init": {
+      "free_bytes": 16593321984,
+      "total_bytes": 16703356928,
+      "free_mib": 15824.62,
+      "total_mib": 15929.56
+    },
+    "after_session_load": {
+      "free_bytes": 16033382400,
+      "total_bytes": 16703356928,
+      "free_mib": 15290.62,
+      "total_mib": 15929.56
+    },
+    "after_inference_and_sync": {
+      "free_bytes": 15486025728,
+      "total_bytes": 16703356928,
+      "free_mib": 14768.62,
+      "total_mib": 15929.56
+    },
+    "free_memory_change_baseline_to_after_load_mib": -534.0,
+    "free_memory_change_baseline_to_after_infer_mib": -1056.0,
+    "gpu_occupied_increase_baseline_to_after_infer_mib": 1056.0,
+    "note": "\u4f7f\u7528 torch.cuda.mem_get_info() \u8bfb\u53d6 NVIDIA \u9a71\u52a8\u62a5\u544a\u7684\u663e\u5b58\uff1bORT \u5206\u914d\u4e0d\u5728 PyTorch caching allocator \u5185\uff0c\u56e0\u6b64\u4f7f\u7528 free memory \u53d8\u5316\u8861\u91cf\u3002"
+  },
+  "profiling_enabled": true,
+  "profile_file": "results/phase3/onnx/gpu_smoke_test/profile_gpu_2026-12-14_20-07-05.json"
+}

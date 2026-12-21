@@ -1,0 +1,185 @@
+{
+  "run_id": "yutongzhu_smolvla_libero_spatial_only_10k_eval_Tesla_T4",
+  "environment": {
+    "platform": "Linux-6.6.117-45.14.1.tl4.x86_64-x86_64-with-glibc2.39",
+    "python": "3.11.1",
+    "torch": "2.7.0+cu126",
+    "cuda_available": true,
+    "gpu": "Tesla T4",
+    "gpu_capability": [
+      7,
+      5
+    ],
+    "gpu_memory_gib": 14.56,
+    "lerobot": "0.4.4",
+    "mujoco": "2.3.3",
+    "robosuite": "1.4.0",
+    "render": {
+      "MUJOCO_GL": "egl",
+      "EGL_PLATFORM": "surfaceless",
+      "GL_RENDERER": "Mesa llvmpipe (software)"
+    }
+  },
+  "config": {
+    "suite": "libero_spatial",
+    "task_ids": [
+      0,
+      2,
+      8
+    ],
+    "seeds": [
+      1000,
+      1001,
+      1002
+    ],
+    "image_size": 256,
+    "max_steps": 280,
+    "n_action_steps": 10,
+    "control_mode": "relative",
+    "repo_id": "yutongzhu/smolvla-libero-spatial-only-10k"
+  },
+  "model_load": {
+    "load_time_s": 16.351,
+    "model_path": "/workspace/embodied_infer/models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+    "policy_type": "smolvla",
+    "device": "cuda",
+    "n_action_steps": 10,
+    "num_steps": 10,
+    "use_amp": false
+  },
+  "warmup": {
+    "first_infer_ms": 921.944,
+    "warmup_actions": 10
+  },
+  "per_task": {
+    "0": {
+      "episodes": 3,
+      "successes": 1,
+      "success_rate": 0.3333,
+      "mean_steps": 212.0,
+      "mean_wall_s": 71.029,
+      "timeouts": 2,
+      "exceptions": 0,
+      "failure_types": [
+        "max_steps_timeout"
+      ]
+    },
+    "2": {
+      "episodes": 3,
+      "successes": 3,
+      "success_rate": 1.0,
+      "mean_steps": 96.33,
+      "mean_wall_s": 33.66,
+      "timeouts": 0,
+      "exceptions": 0,
+      "failure_types": []
+    },
+    "8": {
+      "episodes": 3,
+      "successes": 2,
+      "success_rate": 0.6667,
+      "mean_steps": 160.0,
+      "mean_wall_s": 55.998,
+      "timeouts": 1,
+      "exceptions": 0,
+      "failure_types": [
+        "max_steps_timeout"
+      ]
+    }
+  },
+  "overall": {
+    "episodes": 9,
+    "successes": 6,
+    "success_rate": 0.6667,
+    "mean_steps": 156.11,
+    "timeouts": 3,
+    "exceptions": 0,
+    "total_wall_s": 633.904
+  },
+  "inference": {
+    "load_time_s": 16.351,
+    "first_infer_ms": 921.944,
+    "inference": {
+      "count": 145,
+      "mean_ms": 620.6553,
+      "p50_ms": 617.9457,
+      "p95_ms": 648.4849,
+      "p99_ms": 720.6096,
+      "max_ms": 921.9441,
+      "hz": 1.61
+    },
+    "preprocess": {
+      "count": 145,
+      "mean_ms": 1.7138,
+      "p50_ms": 1.5596,
+      "p95_ms": 1.7656,
+      "p99_ms": 3.5933,
+      "max_ms": 18.4781,
+      "hz": 583.51
+    },
+    "postprocess": {
+      "count": 145,
+      "mean_ms": 0.4092,
+      "p50_ms": 0.3856,
+      "p95_ms": 0.4658,
+      "p99_ms": 0.5499,
+      "max_ms": 2.5923,
+      "hz": 2444.04
+    },
+    "actions_per_infer": {
+      "count": 145,
+      "mean": 10.0,
+      "min": 10,
+      "max": 10
+    },
+    "gpu_memory": {
+      "available": true,
+      "device": "Tesla T4",
+      "allocated_gib": 0.871,
+      "reserved_gib": 1.037,
+      "peak_allocated_gib": 1.009,
+      "peak_reserved_gib": 1.037
+    }
+  },
+  "end_to_end": {
+    "model_call_ms": {
+      "count": 9,
+      "mean_ms": 620.0856,
+      "p50_ms": 622.1021,
+      "p95_ms": 628.0166,
+      "p99_ms": 628.0166,
+      "max_ms": 628.0166,
+      "hz": 1.61
+    },
+    "cached_action_ms": {
+      "count": 9,
+      "mean_ms": 0.0082,
+      "p50_ms": 0.0082,
+      "p95_ms": 0.0089,
+      "p99_ms": 0.0089,
+      "max_ms": 0.0089,
+      "hz": 121621.62
+    },
+    "env_step_ms": {
+      "count": 9,
+      "mean_ms": 279.7683,
+      "p50_ms": 279.4098,
+      "p95_ms": 289.7701,
+      "p99_ms": 289.7701,
+      "max_ms": 289.7701,
+      "hz": 3.57
+    },
+    "action_frequency_hz": {
+      "count": 9,
+      "mean": 2.905,
+      "min": 2.837,
+      "max": 2.988
+    },
+    "episode_wall_ms": {
+      "count": 9,
+      "mean_ms": 53562.5556,
+      "p50_ms": 35957.0,
+      "max_ms": 98645.0
+    }
+  }
+}

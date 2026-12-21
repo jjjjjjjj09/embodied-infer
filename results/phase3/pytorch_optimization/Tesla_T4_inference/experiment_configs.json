@@ -1,0 +1,96 @@
+{
+  "base": {
+    "model": {
+      "repo_id": "yutongzhu/smolvla-libero-spatial-only-10k",
+      "path": "models/yutongzhu_smolvla_libero_spatial_only_10k_eval",
+      "device": "cuda",
+      "n_action_steps": 10,
+      "camera_rename": {
+        "observation.images.image": "observation.images.camera1",
+        "observation.images.image2": "observation.images.camera2"
+      },
+      "state_layout": "eef_pos_3_axis_angle_3_gripper_qpos_2"
+    },
+    "env": {
+      "suite": "libero_spatial",
+      "task_id": 8,
+      "task_ids": [
+        0,
+        2,
+        8
+      ],
+      "image_size": 256,
+      "max_steps": 280,
+      "control_mode": "relative",
+      "num_steps_wait": 10
+    },
+    "benchmark": {
+      "seeds": [
+        1000,
+        1001,
+        1002
+      ],
+      "render_every": 1
+    },
+    "inference_benchmark": {
+      "seed": 1000,
+      "warmup_iterations": 5,
+      "benchmark_iterations": 50
+    },
+    "groups": [
+      {
+        "name": "B0_fp32_steps10",
+        "precision": "fp32",
+        "num_denoising_steps": 10,
+        "n_action_steps": 10
+      },
+      {
+        "name": "B1_fp16_steps10",
+        "precision": "fp16",
+        "num_denoising_steps": 10,
+        "n_action_steps": 10
+      },
+      {
+        "name": "B2_fp32_steps5",
+        "precision": "fp32",
+        "num_denoising_steps": 5,
+        "n_action_steps": 10
+      },
+      {
+        "name": "B3_fp16_steps5",
+        "precision": "fp16",
+        "num_denoising_steps": 5,
+        "n_action_steps": 10
+      }
+    ],
+    "output": {
+      "results_dir": "results/phase3/pytorch_optimization"
+    }
+  },
+  "groups": [
+    {
+      "name": "B0_fp32_steps10",
+      "precision": "fp32",
+      "num_denoising_steps": 10,
+      "n_action_steps": 10
+    },
+    {
+      "name": "B1_fp16_steps10",
+      "precision": "fp16",
+      "num_denoising_steps": 10,
+      "n_action_steps": 10
+    },
+    {
+      "name": "B2_fp32_steps5",
+      "precision": "fp32",
+      "num_denoising_steps": 5,
+      "n_action_steps": 10
+    },
+    {
+      "name": "B3_fp16_steps5",
+      "precision": "fp16",
+      "num_denoising_steps": 5,
+      "n_action_steps": 10
+    }
+  ]
+}

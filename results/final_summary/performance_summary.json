@@ -1,0 +1,20 @@
+{
+  "project": "Embodied Infer",
+  "positioning": "VLA model deployment, inference optimization and engineering evaluation portfolio",
+  "performance_rows": 35,
+  "task_success_rows": 8,
+  "numerical_items": 21,
+  "critical_results": {
+    "phase3_pytorch_b3_speedup": 2.2099,
+    "phase3_ort_cpu_speedup": 1.7018,
+    "phase3_ort_fp16_e2e_speedup_vs_fp32": 2.9217,
+    "phase4_trt_fp32_vs_ort_fp32_e2e": 1.2538,
+    "phase4_cpp_vs_python_e2e": 1.0015,
+    "onnx_closed_loop_success": {
+      "A_pytorch": 0.6667,
+      "B_onnx_fp32": 0.6667,
+      "C_onnx_fp16": 0.5556
+    }
+  },
+  "warning": "Do not multiply speedups from different model scopes, GPUs or timing scopes."
+}

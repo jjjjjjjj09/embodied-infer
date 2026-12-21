@@ -1,0 +1,28 @@
+{
+  "name": "TensorRT_final_vs_ONNXRuntime_FP16",
+  "reference_shape": [
+    1,
+    64,
+    960
+  ],
+  "output_shape": [
+    1,
+    64,
+    960
+  ],
+  "shape_match": true,
+  "max_abs_error": 0.0994720458984375,
+  "mean_abs_error": 0.006688372787471053,
+  "cosine_similarity": 0.9999972581863403,
+  "reference_has_nan": false,
+  "reference_has_inf": false,
+  "has_nan": false,
+  "has_inf": false,
+  "threshold": {
+    "max_abs_error": 0.12,
+    "mean_abs_error": 0.01,
+    "cosine_similarity": 0.9999,
+    "basis": "\u6cbf\u7528 Day8 FP16 ONNX \u5b9e\u6d4b\u8bef\u5dee\u91cf\u7ea7\uff1b\u4ec5\u7528\u4e8e\u89c6\u89c9\u524d\u7aef\u521d\u7b5b\uff0c\u4e0d\u4ee3\u8868\u5b8c\u6574 VLA \u4efb\u52a1\u5bb9\u5dee\u3002"
+  },
+  "passed": true
+}

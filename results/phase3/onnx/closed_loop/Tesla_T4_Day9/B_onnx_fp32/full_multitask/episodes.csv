@@ -1,0 +1,10 @@
+group,task_id,seed,success,failure_type,error,steps,sim_time_s,wall_time_s,total_wall_s,reward,model_calls,cached_action_steps,model_call_mean_ms,model_call_p95_ms,policy_mean_ms,env_step_mean_ms,action_dim_mismatch,action_nan_inf,action_out_of_range,adapter_rejected,video_path,steps_csv
+B_onnx_fp32,0,1000,False,max_steps_timeout,,280,0.56,95.073,95.572,0.0,28,252,586.8849,670.0533,58.6963,280.776,0,0,0,0,task_0/episode_00/episode.mp4,task_0/episode_00/steps.csv
+B_onnx_fp32,0,1001,True,,,81,0.162,27.889,28.157,1.0,9,72,572.5399,594.5548,63.6228,280.6162,0,0,0,0,task_0/episode_01/episode.mp4,task_0/episode_01/steps.csv
+B_onnx_fp32,0,1002,False,max_steps_timeout,,280,0.56,98.152,98.662,0.0,28,252,593.2562,666.8467,59.3331,291.1253,0,0,0,0,task_0/episode_02/episode.mp4,task_0/episode_02/steps.csv
+B_onnx_fp32,2,1000,True,,,86,0.172,31.996,32.29,1.0,9,77,592.7191,661.0653,62.0362,309.9283,0,0,0,0,task_2/episode_00/episode.mp4,task_2/episode_00/steps.csv
+B_onnx_fp32,2,1001,True,,,98,0.196,34.701,35.032,1.0,10,88,589.5375,653.0857,60.1644,293.8538,0,0,0,0,task_2/episode_01/episode.mp4,task_2/episode_01/steps.csv
+B_onnx_fp32,2,1002,True,,,81,0.162,28.399,28.73,1.0,9,72,578.9457,609.9408,64.3345,286.1959,0,0,0,0,task_2/episode_02/episode.mp4,task_2/episode_02/steps.csv
+B_onnx_fp32,8,1000,True,,,113,0.226,38.889,39.194,1.0,12,101,572.2956,606.8286,60.7823,283.2953,0,0,0,0,task_8/episode_00/episode.mp4,task_8/episode_00/steps.csv
+B_onnx_fp32,8,1001,True,,,89,0.178,29.912,30.203,1.0,9,80,586.3907,613.7269,59.3053,276.711,0,0,0,0,task_8/episode_01/episode.mp4,task_8/episode_01/steps.csv
+B_onnx_fp32,8,1002,False,max_steps_timeout,,280,0.56,92.003,92.484,0.0,28,252,580.5318,622.4808,58.0607,270.4482,0,0,0,0,task_8/episode_02/episode.mp4,task_8/episode_02/steps.csv

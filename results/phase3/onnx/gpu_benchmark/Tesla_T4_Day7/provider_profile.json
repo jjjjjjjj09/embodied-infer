@@ -1,0 +1,89 @@
+[
+  {
+    "profile_file": "results/phase3/onnx/gpu_benchmark/Tesla_T4_Day7/profile_b1_standard.json",
+    "node_event_count": 466,
+    "provider_distribution": {
+      "CUDAExecutionProvider": 466
+    },
+    "op_distribution": {
+      "Reshape": 148,
+      "Gemm": 72,
+      "Mul": 72,
+      "Transpose": 51,
+      "Add": 48,
+      "LayerNormalization": 24,
+      "MatMul": 13,
+      "FusedMatMul": 12,
+      "BiasSoftmax": 12,
+      "Tanh": 12,
+      "Conv": 1,
+      "SkipLayerNormalization": 1
+    },
+    "node_time_total_ms": 12.424,
+    "all_nodes_cuda": true,
+    "name": "b1_standard",
+    "session_providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "gpu_resident": false
+  },
+  {
+    "profile_file": "results/phase3/onnx/gpu_benchmark/Tesla_T4_Day7/profile_b2a_cpu_binding.json",
+    "node_event_count": 466,
+    "provider_distribution": {
+      "CUDAExecutionProvider": 466
+    },
+    "op_distribution": {
+      "Reshape": 148,
+      "Gemm": 72,
+      "Mul": 72,
+      "Transpose": 51,
+      "Add": 48,
+      "LayerNormalization": 24,
+      "MatMul": 13,
+      "FusedMatMul": 12,
+      "BiasSoftmax": 12,
+      "Tanh": 12,
+      "Conv": 1,
+      "SkipLayerNormalization": 1
+    },
+    "node_time_total_ms": 11.815,
+    "all_nodes_cuda": true,
+    "name": "b2a_cpu_binding",
+    "session_providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "gpu_resident": false
+  },
+  {
+    "profile_file": "results/phase3/onnx/gpu_benchmark/Tesla_T4_Day7/profile_b2b_gpu_binding.json",
+    "node_event_count": 466,
+    "provider_distribution": {
+      "CUDAExecutionProvider": 466
+    },
+    "op_distribution": {
+      "Reshape": 148,
+      "Gemm": 72,
+      "Mul": 72,
+      "Transpose": 51,
+      "Add": 48,
+      "LayerNormalization": 24,
+      "MatMul": 13,
+      "FusedMatMul": 12,
+      "BiasSoftmax": 12,
+      "Tanh": 12,
+      "Conv": 1,
+      "SkipLayerNormalization": 1
+    },
+    "node_time_total_ms": 15.778,
+    "all_nodes_cuda": true,
+    "name": "b2b_gpu_binding",
+    "session_providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "gpu_resident": true
+  }
+]

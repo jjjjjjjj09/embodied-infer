@@ -1,0 +1,13 @@
+{
+  "shape": [
+    1,
+    3,
+    512,
+    512
+  ],
+  "dtype": "float32",
+  "element_count": 786432,
+  "byte_size": 3145728,
+  "source": "results/phase3/onnx/benchmark/input_pixel_values.npy",
+  "binary": "results/phase4/cpp_deployment/Tesla_V100_SXM2_32GB_run01/input_pixel_values.bin"
+}

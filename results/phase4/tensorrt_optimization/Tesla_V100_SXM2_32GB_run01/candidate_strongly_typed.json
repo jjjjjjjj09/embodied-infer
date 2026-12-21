@@ -1,0 +1,36 @@
+{
+  "path": "strongly_typed",
+  "onnx": "results/phase3/onnx/fp16/vision_connector_fp16_v5.onnx",
+  "engine": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/engines/trt_strongly_typed_fp16onnx.engine",
+  "parse_ok": true,
+  "parse_time_s": 0.3651,
+  "build_time_s": 6.1589,
+  "parse_errors": [],
+  "engine_size_bytes": 197464076,
+  "profiling_verbosity": "ProfilingVerbosity.DETAILED",
+  "io": [
+    {
+      "name": "pixel_values",
+      "mode": "TensorIOMode.INPUT",
+      "dtype": "DataType.FLOAT",
+      "shape": [
+        1,
+        3,
+        512,
+        512
+      ]
+    },
+    {
+      "name": "visual_tokens",
+      "mode": "TensorIOMode.OUTPUT",
+      "dtype": "DataType.FLOAT",
+      "shape": [
+        1,
+        64,
+        960
+      ]
+    }
+  ],
+  "fp16_flag": false,
+  "strongly_typed": true
+}

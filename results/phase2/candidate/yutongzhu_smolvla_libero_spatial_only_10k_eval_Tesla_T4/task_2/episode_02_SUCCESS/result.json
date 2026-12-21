@@ -1,0 +1,53 @@
+{
+  "task_id": 2,
+  "seed": 1002,
+  "success": true,
+  "failure_type": null,
+  "error": null,
+  "steps": 93,
+  "sim_time_s": 0.186,
+  "wall_time_s": 32.25,
+  "action_frequency_hz": 2.884,
+  "reward": 1.0,
+  "policy_ms": {
+    "count": 93,
+    "mean_ms": 67.2973,
+    "p50_ms": 0.0081,
+    "p95_ms": 632.0677,
+    "p99_ms": 650.5562,
+    "max_ms": 650.5562,
+    "hz": 14.86
+  },
+  "model_calls": 10,
+  "cached_action_steps": 83,
+  "model_call_ms": {
+    "count": 10,
+    "mean_ms": 625.7909,
+    "p50_ms": 628.8709,
+    "p95_ms": 650.5562,
+    "p99_ms": 650.5562,
+    "max_ms": 650.5562,
+    "hz": 1.6
+  },
+  "cached_action_ms": {
+    "count": 83,
+    "mean_ms": 0.0089,
+    "p50_ms": 0.008,
+    "p95_ms": 0.0093,
+    "p99_ms": 0.0377,
+    "max_ms": 0.0377,
+    "hz": 112925.17
+  },
+  "env_step_ms": {
+    "count": 93,
+    "mean_ms": 279.4098,
+    "p50_ms": 275.6587,
+    "p95_ms": 311.1892,
+    "p99_ms": 341.2956,
+    "max_ms": 341.2956,
+    "hz": 3.58
+  },
+  "video_frames": 93,
+  "video_path": "task_2/episode_02/episode.mp4",
+  "steps_csv": "task_2/episode_02/steps.csv"
+}

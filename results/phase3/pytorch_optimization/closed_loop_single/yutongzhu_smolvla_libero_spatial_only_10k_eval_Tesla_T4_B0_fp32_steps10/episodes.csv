@@ -1,0 +1,2 @@
+task_id,seed,success,failure_type,error,steps,sim_time_s,wall_time_s,action_frequency_hz,reward,model_calls,cached_action_steps,model_call_mean_ms,model_call_p95_ms,cached_action_mean_ms,env_step_mean_ms,video_frames,total_wall_s,cum_model_call_ms,cum_cached_action_ms,cum_env_step_ms,cum_video_capture_ms,cum_video_encode_ms
+8,1000,True,,,101,0.202,35.454,2.849,1.0,11,90,643.8269,702.2142,0.008,280.8227,101,35.707,7082.096,0.716,28363.095,5.036,253.021

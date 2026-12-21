@@ -1,0 +1,77 @@
+{
+  "group": "R1_ort_fp16",
+  "backend_kind": "ort",
+  "artifact": "results/phase3/onnx/fp16/vision_connector_fp16_v5.onnx",
+  "artifact_size_bytes": 196689629,
+  "gpu": "Tesla V100-SXM2-32GB",
+  "gpu_uuid": "GPU-8ae1c385-583b-fb4c-ea69-0594d79ba3b4",
+  "warmup_runs": 10,
+  "measured_runs": 50,
+  "python": "3.11.1",
+  "python_executable": "/workspace/embodied_infer/.venv-ort-gpu/bin/python",
+  "torch": "2.7.0+cu126",
+  "cuda": "12.6",
+  "environment": "ORT groups use .venv-ort-gpu; TRT groups use .venv-trt",
+  "timing_method": "wall clock with torch.cuda.synchronize() after every inference",
+  "memory_source": "nvidia-smi compute-apps used_gpu_memory for this process",
+  "e2e_cpu_to_cpu": {
+    "load_time_s": 0.5379,
+    "latency": {
+      "runs": 50,
+      "mean_ms": 10.8216,
+      "p50_ms": 10.8181,
+      "p95_ms": 10.8501,
+      "p99_ms": 10.9443,
+      "min_ms": 10.7765,
+      "max_ms": 11.0302,
+      "throughput_samples_per_s": 92.4077
+    },
+    "process_gpu_memory_mib": {
+      "after_load": 598.0,
+      "after_benchmark": 334.0
+    },
+    "output": {
+      "shape": [
+        1,
+        64,
+        960
+      ],
+      "dtype": "float32",
+      "has_nan": false,
+      "has_inf": false,
+      "min": -73.6875,
+      "max": 29.265625,
+      "mean": -0.226266011595726
+    }
+  },
+  "device_resident": {
+    "load_time_s": 0.4025,
+    "latency": {
+      "runs": 50,
+      "mean_ms": 9.922,
+      "p50_ms": 9.9151,
+      "p95_ms": 9.973,
+      "p99_ms": 9.9847,
+      "min_ms": 9.8658,
+      "max_ms": 9.9933,
+      "throughput_samples_per_s": 100.7862
+    },
+    "process_gpu_memory_mib": {
+      "after_load": 610.0,
+      "after_benchmark": 336.0
+    },
+    "output": {
+      "shape": [
+        1,
+        64,
+        960
+      ],
+      "dtype": "float32",
+      "has_nan": false,
+      "has_inf": false,
+      "min": -73.6875,
+      "max": 29.265625,
+      "mean": -0.226266011595726
+    }
+  }
+}

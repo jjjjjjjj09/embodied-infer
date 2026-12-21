@@ -1,0 +1,784 @@
+{
+  "engine_path": "/workspace/embodied_infer/results/phase4/tensorrt_initial/Tesla_V100_SXM2_32GB_run01/engines/vision_connector.engine",
+  "engine_size_bytes": 393970924,
+  "num_layers": 149,
+  "profiling_verbosity": "ProfilingVerbosity.LAYER_NAMES_ONLY",
+  "io_tensors": [
+    {
+      "name": "pixel_values",
+      "mode": "TensorIOMode.INPUT",
+      "dtype": "DataType.FLOAT",
+      "shape": [
+        1,
+        3,
+        512,
+        512
+      ]
+    },
+    {
+      "name": "visual_tokens",
+      "mode": "TensorIOMode.OUTPUT",
+      "dtype": "DataType.FLOAT",
+      "shape": [
+        1,
+        64,
+        960
+      ]
+    }
+  ],
+  "engine_information": {
+    "Layers": [
+      "[trainStation1]",
+      "dummy_shape_call__mye2088_0_myl1_0",
+      "__myl_Mov_myl1_1",
+      "__myl_Mov_myl1_2",
+      "__myl_Mov_myl1_3",
+      "day8_input_cast_fp32_to_fp16",
+      "/vision_model/embeddings/Cast_1_output_0[DevicetoShapeHostCopy]",
+      "/vision_model/embeddings/Cast_output_0[DevicetoShapeHostCopy]",
+      "/vision_model/embeddings/NonZero",
+      "/vision_model/embeddings/patch_embedding/Conv",
+      "/vision_model/embeddings/NonZero[size][DevicetoShapeHostCopy]",
+      "[trainStation2]",
+      "[ShapeHostToDeviceCopy 628]",
+      "[ShapeHostToDeviceCopy 627]",
+      "__mye21355_0_myl11_0",
+      "__myl_CasResRepIotCasAddDivMulMulResLtNotCas_myl11_1",
+      "__myl_Sum_myl11_2",
+      "__myl_Mov_myl11_3",
+      "__myl_CasResRepIotCasAddDivMulMulResLtNotCas_myl11_4",
+      "__myl_Sum_myl11_5",
+      "__myl_MulAddResCas_myl11_6",
+      "__myl_RepResCasSliRepResConCas_myl11_7",
+      "__myl_Sca_myl11_8",
+      "__myl_Tra_myl11_9",
+      "__myl_CasCasGatAddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_10",
+      "/vision_model/encoder/layers_0/self_attn/v_proj/MatMul+/vision_model/encoder/layers_0/self_attn/k_proj/MatMul+/vision_model/encoder/layers_0/self_attn/q_proj/MatMul_myl11_11",
+      "/vision_model/encoder/layers_0/self_attn/MatMul_myl11_12",
+      "__myl_RepSubCasSelMulAddMaxSubExpSumDivMul_myl11_13",
+      "/vision_model/encoder/layers_0/self_attn/MatMul_1_myl11_14",
+      "/vision_model/encoder/layers_0/self_attn/out_proj/MatMul_myl11_15",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_16",
+      "/vision_model/encoder/layers_0/mlp/fc1/MatMul_myl11_17",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_18",
+      "/vision_model/encoder/layers_0/mlp/fc2/MatMul_myl11_19",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_20",
+      "/vision_model/encoder/layers_1/self_attn/v_proj/MatMul+/vision_model/encoder/layers_1/self_attn/k_proj/MatMul+/vision_model/encoder/layers_1/self_attn/q_proj/MatMul_myl11_21",
+      "/vision_model/encoder/layers_1/self_attn/MatMul_myl11_22",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_23",
+      "/vision_model/encoder/layers_1/self_attn/MatMul_1_myl11_24",
+      "/vision_model/encoder/layers_1/self_attn/out_proj/MatMul_myl11_25",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_26",
+      "/vision_model/encoder/layers_1/mlp/fc1/MatMul_myl11_27",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_28",
+      "/vision_model/encoder/layers_1/mlp/fc2/MatMul_myl11_29",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_30",
+      "/vision_model/encoder/layers_2/self_attn/v_proj/MatMul+/vision_model/encoder/layers_2/self_attn/k_proj/MatMul+/vision_model/encoder/layers_2/self_attn/q_proj/MatMul_myl11_31",
+      "/vision_model/encoder/layers_2/self_attn/MatMul_myl11_32",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_33",
+      "/vision_model/encoder/layers_2/self_attn/MatMul_1_myl11_34",
+      "/vision_model/encoder/layers_2/self_attn/out_proj/MatMul_myl11_35",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_36",
+      "/vision_model/encoder/layers_2/mlp/fc1/MatMul_myl11_37",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_38",
+      "/vision_model/encoder/layers_2/mlp/fc2/MatMul_myl11_39",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_40",
+      "/vision_model/encoder/layers_3/self_attn/v_proj/MatMul+/vision_model/encoder/layers_3/self_attn/k_proj/MatMul+/vision_model/encoder/layers_3/self_attn/q_proj/MatMul_myl11_41",
+      "/vision_model/encoder/layers_3/self_attn/MatMul_myl11_42",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_43",
+      "/vision_model/encoder/layers_3/self_attn/MatMul_1_myl11_44",
+      "/vision_model/encoder/layers_3/self_attn/out_proj/MatMul_myl11_45",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_46",
+      "/vision_model/encoder/layers_3/mlp/fc1/MatMul_myl11_47",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_48",
+      "/vision_model/encoder/layers_3/mlp/fc2/MatMul_myl11_49",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_50",
+      "/vision_model/encoder/layers_4/self_attn/v_proj/MatMul+/vision_model/encoder/layers_4/self_attn/k_proj/MatMul+/vision_model/encoder/layers_4/self_attn/q_proj/MatMul_myl11_51",
+      "/vision_model/encoder/layers_4/self_attn/MatMul_myl11_52",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_53",
+      "/vision_model/encoder/layers_4/self_attn/MatMul_1_myl11_54",
+      "/vision_model/encoder/layers_4/self_attn/out_proj/MatMul_myl11_55",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_56",
+      "/vision_model/encoder/layers_4/mlp/fc1/MatMul_myl11_57",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_58",
+      "/vision_model/encoder/layers_4/mlp/fc2/MatMul_myl11_59",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_60",
+      "/vision_model/encoder/layers_5/self_attn/v_proj/MatMul+/vision_model/encoder/layers_5/self_attn/k_proj/MatMul+/vision_model/encoder/layers_5/self_attn/q_proj/MatMul_myl11_61",
+      "/vision_model/encoder/layers_5/self_attn/MatMul_myl11_62",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_63",
+      "/vision_model/encoder/layers_5/self_attn/MatMul_1_myl11_64",
+      "/vision_model/encoder/layers_5/self_attn/out_proj/MatMul_myl11_65",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_66",
+      "/vision_model/encoder/layers_5/mlp/fc1/MatMul_myl11_67",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_68",
+      "/vision_model/encoder/layers_5/mlp/fc2/MatMul_myl11_69",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_70",
+      "/vision_model/encoder/layers_6/self_attn/v_proj/MatMul+/vision_model/encoder/layers_6/self_attn/k_proj/MatMul+/vision_model/encoder/layers_6/self_attn/q_proj/MatMul_myl11_71",
+      "/vision_model/encoder/layers_6/self_attn/MatMul_myl11_72",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_73",
+      "/vision_model/encoder/layers_6/self_attn/MatMul_1_myl11_74",
+      "/vision_model/encoder/layers_6/self_attn/out_proj/MatMul_myl11_75",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_76",
+      "/vision_model/encoder/layers_6/mlp/fc1/MatMul_myl11_77",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_78",
+      "/vision_model/encoder/layers_6/mlp/fc2/MatMul_myl11_79",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_80",
+      "/vision_model/encoder/layers_7/self_attn/v_proj/MatMul+/vision_model/encoder/layers_7/self_attn/k_proj/MatMul+/vision_model/encoder/layers_7/self_attn/q_proj/MatMul_myl11_81",
+      "/vision_model/encoder/layers_7/self_attn/MatMul_myl11_82",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_83",
+      "/vision_model/encoder/layers_7/self_attn/MatMul_1_myl11_84",
+      "/vision_model/encoder/layers_7/self_attn/out_proj/MatMul_myl11_85",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_86",
+      "/vision_model/encoder/layers_7/mlp/fc1/MatMul_myl11_87",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_88",
+      "/vision_model/encoder/layers_7/mlp/fc2/MatMul_myl11_89",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_90",
+      "/vision_model/encoder/layers_8/self_attn/v_proj/MatMul+/vision_model/encoder/layers_8/self_attn/k_proj/MatMul+/vision_model/encoder/layers_8/self_attn/q_proj/MatMul_myl11_91",
+      "/vision_model/encoder/layers_8/self_attn/MatMul_myl11_92",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_93",
+      "/vision_model/encoder/layers_8/self_attn/MatMul_1_myl11_94",
+      "/vision_model/encoder/layers_8/self_attn/out_proj/MatMul_myl11_95",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_96",
+      "/vision_model/encoder/layers_8/mlp/fc1/MatMul_myl11_97",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_98",
+      "/vision_model/encoder/layers_8/mlp/fc2/MatMul_myl11_99",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_100",
+      "/vision_model/encoder/layers_9/self_attn/v_proj/MatMul+/vision_model/encoder/layers_9/self_attn/k_proj/MatMul+/vision_model/encoder/layers_9/self_attn/q_proj/MatMul_myl11_101",
+      "/vision_model/encoder/layers_9/self_attn/MatMul_myl11_102",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_103",
+      "/vision_model/encoder/layers_9/self_attn/MatMul_1_myl11_104",
+      "/vision_model/encoder/layers_9/self_attn/out_proj/MatMul_myl11_105",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_106",
+      "/vision_model/encoder/layers_9/mlp/fc1/MatMul_myl11_107",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_108",
+      "/vision_model/encoder/layers_9/mlp/fc2/MatMul_myl11_109",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_110",
+      "/vision_model/encoder/layers_10/self_attn/v_proj/MatMul+/vision_model/encoder/layers_10/self_attn/k_proj/MatMul+/vision_model/encoder/layers_10/self_attn/q_proj/MatMul_myl11_111",
+      "/vision_model/encoder/layers_10/self_attn/MatMul_myl11_112",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_113",
+      "/vision_model/encoder/layers_10/self_attn/MatMul_1_myl11_114",
+      "/vision_model/encoder/layers_10/self_attn/out_proj/MatMul_myl11_115",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_116",
+      "/vision_model/encoder/layers_10/mlp/fc1/MatMul_myl11_117",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_118",
+      "/vision_model/encoder/layers_10/mlp/fc2/MatMul_myl11_119",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_120",
+      "/vision_model/encoder/layers_11/self_attn/v_proj/MatMul+/vision_model/encoder/layers_11/self_attn/k_proj/MatMul+/vision_model/encoder/layers_11/self_attn/q_proj/MatMul_myl11_121",
+      "/vision_model/encoder/layers_11/self_attn/MatMul_myl11_122",
+      "__myl_MulAddMaxSubExpSumDivMul_myl11_123",
+      "/vision_model/encoder/layers_11/self_attn/MatMul_1_myl11_124",
+      "/vision_model/encoder/layers_11/self_attn/out_proj/MatMul_myl11_125",
+      "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_126",
+      "/vision_model/encoder/layers_11/mlp/fc1/MatMul_myl11_127",
+      "__myl_MulMulMulAddMulTanAddMulMul_myl11_128",
+      "/vision_model/encoder/layers_11/mlp/fc2/MatMul_myl11_129",
+      "__myl_AddMeaSubMulMea_myl11_130",
+      "__myl_AddSqrDivMulMulAddResTraResTra_myl11_131",
+      "/connector/modality_projection/proj/MatMul_myl11_132",
+      "__myl_Cas_myl11_133",
+      "[trainStation3]"
+    ],
+    "Bindings": [
+      "pixel_values",
+      "visual_tokens"
+    ]
+  },
+  "layers": [
+    {
+      "index": 0,
+      "information": "[trainStation1]"
+    },
+    {
+      "index": 1,
+      "information": "dummy_shape_call__mye2088_0_myl1_0"
+    },
+    {
+      "index": 2,
+      "information": "__myl_Mov_myl1_1"
+    },
+    {
+      "index": 3,
+      "information": "__myl_Mov_myl1_2"
+    },
+    {
+      "index": 4,
+      "information": "__myl_Mov_myl1_3"
+    },
+    {
+      "index": 5,
+      "information": "day8_input_cast_fp32_to_fp16"
+    },
+    {
+      "index": 6,
+      "information": "/vision_model/embeddings/Cast_1_output_0[DevicetoShapeHostCopy]"
+    },
+    {
+      "index": 7,
+      "information": "/vision_model/embeddings/Cast_output_0[DevicetoShapeHostCopy]"
+    },
+    {
+      "index": 8,
+      "information": "/vision_model/embeddings/NonZero"
+    },
+    {
+      "index": 9,
+      "information": "/vision_model/embeddings/patch_embedding/Conv"
+    },
+    {
+      "index": 10,
+      "information": "/vision_model/embeddings/NonZero[size][DevicetoShapeHostCopy]"
+    },
+    {
+      "index": 11,
+      "information": "[trainStation2]"
+    },
+    {
+      "index": 12,
+      "information": "[ShapeHostToDeviceCopy 628]"
+    },
+    {
+      "index": 13,
+      "information": "[ShapeHostToDeviceCopy 627]"
+    },
+    {
+      "index": 14,
+      "information": "__mye21355_0_myl11_0"
+    },
+    {
+      "index": 15,
+      "information": "__myl_CasResRepIotCasAddDivMulMulResLtNotCas_myl11_1"
+    },
+    {
+      "index": 16,
+      "information": "__myl_Sum_myl11_2"
+    },
+    {
+      "index": 17,
+      "information": "__myl_Mov_myl11_3"
+    },
+    {
+      "index": 18,
+      "information": "__myl_CasResRepIotCasAddDivMulMulResLtNotCas_myl11_4"
+    },
+    {
+      "index": 19,
+      "information": "__myl_Sum_myl11_5"
+    },
+    {
+      "index": 20,
+      "information": "__myl_MulAddResCas_myl11_6"
+    },
+    {
+      "index": 21,
+      "information": "__myl_RepResCasSliRepResConCas_myl11_7"
+    },
+    {
+      "index": 22,
+      "information": "__myl_Sca_myl11_8"
+    },
+    {
+      "index": 23,
+      "information": "__myl_Tra_myl11_9"
+    },
+    {
+      "index": 24,
+      "information": "__myl_CasCasGatAddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_10"
+    },
+    {
+      "index": 25,
+      "information": "/vision_model/encoder/layers_0/self_attn/v_proj/MatMul+/vision_model/encoder/layers_0/self_attn/k_proj/MatMul+/vision_model/encoder/layers_0/self_attn/q_proj/MatMul_myl11_11"
+    },
+    {
+      "index": 26,
+      "information": "/vision_model/encoder/layers_0/self_attn/MatMul_myl11_12"
+    },
+    {
+      "index": 27,
+      "information": "__myl_RepSubCasSelMulAddMaxSubExpSumDivMul_myl11_13"
+    },
+    {
+      "index": 28,
+      "information": "/vision_model/encoder/layers_0/self_attn/MatMul_1_myl11_14"
+    },
+    {
+      "index": 29,
+      "information": "/vision_model/encoder/layers_0/self_attn/out_proj/MatMul_myl11_15"
+    },
+    {
+      "index": 30,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_16"
+    },
+    {
+      "index": 31,
+      "information": "/vision_model/encoder/layers_0/mlp/fc1/MatMul_myl11_17"
+    },
+    {
+      "index": 32,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_18"
+    },
+    {
+      "index": 33,
+      "information": "/vision_model/encoder/layers_0/mlp/fc2/MatMul_myl11_19"
+    },
+    {
+      "index": 34,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_20"
+    },
+    {
+      "index": 35,
+      "information": "/vision_model/encoder/layers_1/self_attn/v_proj/MatMul+/vision_model/encoder/layers_1/self_attn/k_proj/MatMul+/vision_model/encoder/layers_1/self_attn/q_proj/MatMul_myl11_21"
+    },
+    {
+      "index": 36,
+      "information": "/vision_model/encoder/layers_1/self_attn/MatMul_myl11_22"
+    },
+    {
+      "index": 37,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_23"
+    },
+    {
+      "index": 38,
+      "information": "/vision_model/encoder/layers_1/self_attn/MatMul_1_myl11_24"
+    },
+    {
+      "index": 39,
+      "information": "/vision_model/encoder/layers_1/self_attn/out_proj/MatMul_myl11_25"
+    },
+    {
+      "index": 40,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_26"
+    },
+    {
+      "index": 41,
+      "information": "/vision_model/encoder/layers_1/mlp/fc1/MatMul_myl11_27"
+    },
+    {
+      "index": 42,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_28"
+    },
+    {
+      "index": 43,
+      "information": "/vision_model/encoder/layers_1/mlp/fc2/MatMul_myl11_29"
+    },
+    {
+      "index": 44,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_30"
+    },
+    {
+      "index": 45,
+      "information": "/vision_model/encoder/layers_2/self_attn/v_proj/MatMul+/vision_model/encoder/layers_2/self_attn/k_proj/MatMul+/vision_model/encoder/layers_2/self_attn/q_proj/MatMul_myl11_31"
+    },
+    {
+      "index": 46,
+      "information": "/vision_model/encoder/layers_2/self_attn/MatMul_myl11_32"
+    },
+    {
+      "index": 47,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_33"
+    },
+    {
+      "index": 48,
+      "information": "/vision_model/encoder/layers_2/self_attn/MatMul_1_myl11_34"
+    },
+    {
+      "index": 49,
+      "information": "/vision_model/encoder/layers_2/self_attn/out_proj/MatMul_myl11_35"
+    },
+    {
+      "index": 50,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_36"
+    },
+    {
+      "index": 51,
+      "information": "/vision_model/encoder/layers_2/mlp/fc1/MatMul_myl11_37"
+    },
+    {
+      "index": 52,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_38"
+    },
+    {
+      "index": 53,
+      "information": "/vision_model/encoder/layers_2/mlp/fc2/MatMul_myl11_39"
+    },
+    {
+      "index": 54,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_40"
+    },
+    {
+      "index": 55,
+      "information": "/vision_model/encoder/layers_3/self_attn/v_proj/MatMul+/vision_model/encoder/layers_3/self_attn/k_proj/MatMul+/vision_model/encoder/layers_3/self_attn/q_proj/MatMul_myl11_41"
+    },
+    {
+      "index": 56,
+      "information": "/vision_model/encoder/layers_3/self_attn/MatMul_myl11_42"
+    },
+    {
+      "index": 57,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_43"
+    },
+    {
+      "index": 58,
+      "information": "/vision_model/encoder/layers_3/self_attn/MatMul_1_myl11_44"
+    },
+    {
+      "index": 59,
+      "information": "/vision_model/encoder/layers_3/self_attn/out_proj/MatMul_myl11_45"
+    },
+    {
+      "index": 60,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_46"
+    },
+    {
+      "index": 61,
+      "information": "/vision_model/encoder/layers_3/mlp/fc1/MatMul_myl11_47"
+    },
+    {
+      "index": 62,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_48"
+    },
+    {
+      "index": 63,
+      "information": "/vision_model/encoder/layers_3/mlp/fc2/MatMul_myl11_49"
+    },
+    {
+      "index": 64,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_50"
+    },
+    {
+      "index": 65,
+      "information": "/vision_model/encoder/layers_4/self_attn/v_proj/MatMul+/vision_model/encoder/layers_4/self_attn/k_proj/MatMul+/vision_model/encoder/layers_4/self_attn/q_proj/MatMul_myl11_51"
+    },
+    {
+      "index": 66,
+      "information": "/vision_model/encoder/layers_4/self_attn/MatMul_myl11_52"
+    },
+    {
+      "index": 67,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_53"
+    },
+    {
+      "index": 68,
+      "information": "/vision_model/encoder/layers_4/self_attn/MatMul_1_myl11_54"
+    },
+    {
+      "index": 69,
+      "information": "/vision_model/encoder/layers_4/self_attn/out_proj/MatMul_myl11_55"
+    },
+    {
+      "index": 70,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_56"
+    },
+    {
+      "index": 71,
+      "information": "/vision_model/encoder/layers_4/mlp/fc1/MatMul_myl11_57"
+    },
+    {
+      "index": 72,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_58"
+    },
+    {
+      "index": 73,
+      "information": "/vision_model/encoder/layers_4/mlp/fc2/MatMul_myl11_59"
+    },
+    {
+      "index": 74,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_60"
+    },
+    {
+      "index": 75,
+      "information": "/vision_model/encoder/layers_5/self_attn/v_proj/MatMul+/vision_model/encoder/layers_5/self_attn/k_proj/MatMul+/vision_model/encoder/layers_5/self_attn/q_proj/MatMul_myl11_61"
+    },
+    {
+      "index": 76,
+      "information": "/vision_model/encoder/layers_5/self_attn/MatMul_myl11_62"
+    },
+    {
+      "index": 77,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_63"
+    },
+    {
+      "index": 78,
+      "information": "/vision_model/encoder/layers_5/self_attn/MatMul_1_myl11_64"
+    },
+    {
+      "index": 79,
+      "information": "/vision_model/encoder/layers_5/self_attn/out_proj/MatMul_myl11_65"
+    },
+    {
+      "index": 80,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_66"
+    },
+    {
+      "index": 81,
+      "information": "/vision_model/encoder/layers_5/mlp/fc1/MatMul_myl11_67"
+    },
+    {
+      "index": 82,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_68"
+    },
+    {
+      "index": 83,
+      "information": "/vision_model/encoder/layers_5/mlp/fc2/MatMul_myl11_69"
+    },
+    {
+      "index": 84,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_70"
+    },
+    {
+      "index": 85,
+      "information": "/vision_model/encoder/layers_6/self_attn/v_proj/MatMul+/vision_model/encoder/layers_6/self_attn/k_proj/MatMul+/vision_model/encoder/layers_6/self_attn/q_proj/MatMul_myl11_71"
+    },
+    {
+      "index": 86,
+      "information": "/vision_model/encoder/layers_6/self_attn/MatMul_myl11_72"
+    },
+    {
+      "index": 87,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_73"
+    },
+    {
+      "index": 88,
+      "information": "/vision_model/encoder/layers_6/self_attn/MatMul_1_myl11_74"
+    },
+    {
+      "index": 89,
+      "information": "/vision_model/encoder/layers_6/self_attn/out_proj/MatMul_myl11_75"
+    },
+    {
+      "index": 90,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_76"
+    },
+    {
+      "index": 91,
+      "information": "/vision_model/encoder/layers_6/mlp/fc1/MatMul_myl11_77"
+    },
+    {
+      "index": 92,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_78"
+    },
+    {
+      "index": 93,
+      "information": "/vision_model/encoder/layers_6/mlp/fc2/MatMul_myl11_79"
+    },
+    {
+      "index": 94,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_80"
+    },
+    {
+      "index": 95,
+      "information": "/vision_model/encoder/layers_7/self_attn/v_proj/MatMul+/vision_model/encoder/layers_7/self_attn/k_proj/MatMul+/vision_model/encoder/layers_7/self_attn/q_proj/MatMul_myl11_81"
+    },
+    {
+      "index": 96,
+      "information": "/vision_model/encoder/layers_7/self_attn/MatMul_myl11_82"
+    },
+    {
+      "index": 97,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_83"
+    },
+    {
+      "index": 98,
+      "information": "/vision_model/encoder/layers_7/self_attn/MatMul_1_myl11_84"
+    },
+    {
+      "index": 99,
+      "information": "/vision_model/encoder/layers_7/self_attn/out_proj/MatMul_myl11_85"
+    },
+    {
+      "index": 100,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_86"
+    },
+    {
+      "index": 101,
+      "information": "/vision_model/encoder/layers_7/mlp/fc1/MatMul_myl11_87"
+    },
+    {
+      "index": 102,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_88"
+    },
+    {
+      "index": 103,
+      "information": "/vision_model/encoder/layers_7/mlp/fc2/MatMul_myl11_89"
+    },
+    {
+      "index": 104,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_90"
+    },
+    {
+      "index": 105,
+      "information": "/vision_model/encoder/layers_8/self_attn/v_proj/MatMul+/vision_model/encoder/layers_8/self_attn/k_proj/MatMul+/vision_model/encoder/layers_8/self_attn/q_proj/MatMul_myl11_91"
+    },
+    {
+      "index": 106,
+      "information": "/vision_model/encoder/layers_8/self_attn/MatMul_myl11_92"
+    },
+    {
+      "index": 107,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_93"
+    },
+    {
+      "index": 108,
+      "information": "/vision_model/encoder/layers_8/self_attn/MatMul_1_myl11_94"
+    },
+    {
+      "index": 109,
+      "information": "/vision_model/encoder/layers_8/self_attn/out_proj/MatMul_myl11_95"
+    },
+    {
+      "index": 110,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_96"
+    },
+    {
+      "index": 111,
+      "information": "/vision_model/encoder/layers_8/mlp/fc1/MatMul_myl11_97"
+    },
+    {
+      "index": 112,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_98"
+    },
+    {
+      "index": 113,
+      "information": "/vision_model/encoder/layers_8/mlp/fc2/MatMul_myl11_99"
+    },
+    {
+      "index": 114,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_100"
+    },
+    {
+      "index": 115,
+      "information": "/vision_model/encoder/layers_9/self_attn/v_proj/MatMul+/vision_model/encoder/layers_9/self_attn/k_proj/MatMul+/vision_model/encoder/layers_9/self_attn/q_proj/MatMul_myl11_101"
+    },
+    {
+      "index": 116,
+      "information": "/vision_model/encoder/layers_9/self_attn/MatMul_myl11_102"
+    },
+    {
+      "index": 117,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_103"
+    },
+    {
+      "index": 118,
+      "information": "/vision_model/encoder/layers_9/self_attn/MatMul_1_myl11_104"
+    },
+    {
+      "index": 119,
+      "information": "/vision_model/encoder/layers_9/self_attn/out_proj/MatMul_myl11_105"
+    },
+    {
+      "index": 120,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_106"
+    },
+    {
+      "index": 121,
+      "information": "/vision_model/encoder/layers_9/mlp/fc1/MatMul_myl11_107"
+    },
+    {
+      "index": 122,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_108"
+    },
+    {
+      "index": 123,
+      "information": "/vision_model/encoder/layers_9/mlp/fc2/MatMul_myl11_109"
+    },
+    {
+      "index": 124,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_110"
+    },
+    {
+      "index": 125,
+      "information": "/vision_model/encoder/layers_10/self_attn/v_proj/MatMul+/vision_model/encoder/layers_10/self_attn/k_proj/MatMul+/vision_model/encoder/layers_10/self_attn/q_proj/MatMul_myl11_111"
+    },
+    {
+      "index": 126,
+      "information": "/vision_model/encoder/layers_10/self_attn/MatMul_myl11_112"
+    },
+    {
+      "index": 127,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_113"
+    },
+    {
+      "index": 128,
+      "information": "/vision_model/encoder/layers_10/self_attn/MatMul_1_myl11_114"
+    },
+    {
+      "index": 129,
+      "information": "/vision_model/encoder/layers_10/self_attn/out_proj/MatMul_myl11_115"
+    },
+    {
+      "index": 130,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_116"
+    },
+    {
+      "index": 131,
+      "information": "/vision_model/encoder/layers_10/mlp/fc1/MatMul_myl11_117"
+    },
+    {
+      "index": 132,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_118"
+    },
+    {
+      "index": 133,
+      "information": "/vision_model/encoder/layers_10/mlp/fc2/MatMul_myl11_119"
+    },
+    {
+      "index": 134,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_120"
+    },
+    {
+      "index": 135,
+      "information": "/vision_model/encoder/layers_11/self_attn/v_proj/MatMul+/vision_model/encoder/layers_11/self_attn/k_proj/MatMul+/vision_model/encoder/layers_11/self_attn/q_proj/MatMul_myl11_121"
+    },
+    {
+      "index": 136,
+      "information": "/vision_model/encoder/layers_11/self_attn/MatMul_myl11_122"
+    },
+    {
+      "index": 137,
+      "information": "__myl_MulAddMaxSubExpSumDivMul_myl11_123"
+    },
+    {
+      "index": 138,
+      "information": "/vision_model/encoder/layers_11/self_attn/MatMul_1_myl11_124"
+    },
+    {
+      "index": 139,
+      "information": "/vision_model/encoder/layers_11/self_attn/out_proj/MatMul_myl11_125"
+    },
+    {
+      "index": 140,
+      "information": "__myl_AddMeaSubMulMeaAddSqrDivMulMulAdd_myl11_126"
+    },
+    {
+      "index": 141,
+      "information": "/vision_model/encoder/layers_11/mlp/fc1/MatMul_myl11_127"
+    },
+    {
+      "index": 142,
+      "information": "__myl_MulMulMulAddMulTanAddMulMul_myl11_128"
+    },
+    {
+      "index": 143,
+      "information": "/vision_model/encoder/layers_11/mlp/fc2/MatMul_myl11_129"
+    },
+    {
+      "index": 144,
+      "information": "__myl_AddMeaSubMulMea_myl11_130"
+    },
+    {
+      "index": 145,
+      "information": "__myl_AddSqrDivMulMulAddResTraResTra_myl11_131"
+    },
+    {
+      "index": 146,
+      "information": "/connector/modality_projection/proj/MatMul_myl11_132"
+    },
+    {
+      "index": 147,
+      "information": "__myl_Cas_myl11_133"
+    },
+    {
+      "index": 148,
+      "information": "[trainStation3]"
+    }
+  ]
+}

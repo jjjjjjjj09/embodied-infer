@@ -1,0 +1,19 @@
+env:
+  suite: libero_spatial
+  task_id: 8
+  task_ids: [0, 2, 8]
+  image_size: 256
+  max_steps: 280
+  control_mode: relative
+  num_steps_wait: 10
+model:
+  repo_id: Beeface/smolvla-libero-spatial
+  path: models/smolvla_libero_spatial
+  device: cuda
+  n_action_steps: 50
+benchmark:
+  episodes_per_task: 10
+  seeds: [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009]
+  render_every: 1
+output:
+  results_dir: results/phase2

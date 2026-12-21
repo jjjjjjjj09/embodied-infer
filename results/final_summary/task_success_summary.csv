@@ -1,0 +1,9 @@
+stage,experiment,backend,gpu,episodes,successes,success_rate,mean_steps,timeouts,exceptions,total_wall_s,action_dim_mismatch,action_nan_inf,source_file,note
+phase2,full_vla_baseline,PyTorch FP32,Tesla T4,9,6,0.6667,156.11,3,0,633.904,,,results/phase2/candidate/yutongzhu_smolvla_libero_spatial_only_10k_eval_Tesla_T4/benchmark_summary.json,
+phase3,B0_fp32_steps10,PyTorch FP32,Tesla T4,9,6,0.6667,156.11,3,0,684.126,,,results/phase3/pytorch_optimization/closed_loop_full/B0_fp32_steps10_summary.json,
+phase3,B1_fp16_steps10,PyTorch FP16,Tesla T4,9,6,0.6667,155.11,3,0,665.155,,,results/phase3/pytorch_optimization/closed_loop_full/B1_fp16_steps10_summary.json,
+phase3,B2_fp32_steps5,PyTorch FP32,Tesla T4,9,7,0.7778,156.89,1,1,660.154,,,results/phase3/pytorch_optimization/closed_loop_full/B2_fp32_steps5_summary.json,
+phase3,B3_fp16_steps5,PyTorch FP16,Tesla T4,9,6,0.6667,163.56,3,0,666.887,,,results/phase3/pytorch_optimization/closed_loop_full/B3_fp16_steps5_summary.json,
+phase3,A_pytorch,PyTorch policy + A PyTorch vision,Tesla T4,9,6,0.6667,172.67,3,0,669.854,0,0,results/phase3/onnx/closed_loop/Tesla_T4_Day9/benchmark_summary.json,model_call_mean_ms=446.016; episode_wall_mean_s=56.66
+phase3,B_onnx_fp32,PyTorch policy + B ONNX FP32 vision,Tesla T4,9,6,0.6667,154.22,3,0,634.964,0,0,results/phase3/onnx/closed_loop/Tesla_T4_Day9/benchmark_summary.json,model_call_mean_ms=583.678; episode_wall_mean_s=53.002
+phase3,C_onnx_fp16,PyTorch policy + C ONNX FP16 vision,Tesla T4,9,5,0.5556,172.89,4,0,635.519,0,0,results/phase3/onnx/closed_loop/Tesla_T4_Day9/benchmark_summary.json,model_call_mean_ms=385.595; episode_wall_mean_s=53.78

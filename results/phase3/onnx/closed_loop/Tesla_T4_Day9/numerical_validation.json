@@ -1,0 +1,87 @@
+{
+  "reference": "native PyTorch vision frontend, same real observation",
+  "threshold_policy": "\u4e0d\u5957\u7528 FP32 1e-3 \u9608\u503c\uff1b\u89c6\u89c9 token \u5dee\u5f02\u4ec5\u7528\u4e8e\u5206\u6790\uff0c\u6700\u7ec8\u4ee5\u95ed\u73af\u6210\u529f\u7387\u4e3a\u5224\u636e\u3002",
+  "comparisons": [
+    {
+      "name": "B_onnx_fp32_vs_native_pytorch",
+      "a_shape": [
+        1,
+        64,
+        960
+      ],
+      "b_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 18.046875,
+      "mean_abs_error": 1.551207080297172,
+      "cosine_similarity": 0.8869924545288086,
+      "a_has_nan": false,
+      "a_has_inf": false,
+      "b_has_nan": false,
+      "b_has_inf": false
+    },
+    {
+      "name": "C_onnx_fp16_vs_native_pytorch",
+      "a_shape": [
+        1,
+        64,
+        960
+      ],
+      "b_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 18.046875,
+      "mean_abs_error": 1.5512533990278219,
+      "cosine_similarity": 0.8869810700416565,
+      "a_has_nan": false,
+      "a_has_inf": false,
+      "b_has_nan": false,
+      "b_has_inf": false
+    },
+    {
+      "name": "C_onnx_fp16_vs_B_onnx_fp32",
+      "a_shape": [
+        1,
+        64,
+        960
+      ],
+      "b_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 0.5,
+      "mean_abs_error": 0.006716454564593732,
+      "cosine_similarity": 0.9999963641166687,
+      "a_has_nan": false,
+      "a_has_inf": false,
+      "b_has_nan": false,
+      "b_has_inf": false
+    },
+    {
+      "name": "B_onnx_fp32_task8_seed1000_action_trajectory_vs_A",
+      "a_steps": 280,
+      "b_steps": 113,
+      "compared_steps": 113,
+      "max_abs_action_error": 1.9830648303031921,
+      "mean_abs_action_error": 0.072918111906789,
+      "note": "\u4ec5\u63cf\u8ff0\u540c\u4e00 task/seed \u7684\u5b9e\u9645\u52a8\u4f5c\u5dee\u5f02\uff0c\u4e0d\u4f5c\u4e3a\u4e25\u683c\u6570\u503c\u4e00\u81f4\u6027\u5224\u636e\u3002"
+    },
+    {
+      "name": "C_onnx_fp16_task8_seed1000_action_trajectory_vs_A",
+      "a_steps": 280,
+      "b_steps": 280,
+      "compared_steps": 280,
+      "max_abs_action_error": 2.0,
+      "mean_abs_action_error": 0.05842244853959027,
+      "note": "\u4ec5\u63cf\u8ff0\u540c\u4e00 task/seed \u7684\u5b9e\u9645\u52a8\u4f5c\u5dee\u5f02\uff0c\u4e0d\u4f5c\u4e3a\u4e25\u683c\u6570\u503c\u4e00\u81f4\u6027\u5224\u636e\u3002"
+    }
+  ]
+}

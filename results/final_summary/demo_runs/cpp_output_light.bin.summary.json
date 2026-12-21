@@ -1,0 +1,48 @@
+{
+  "backend": "C++ TensorRT FP32",
+  "engine": "results/phase4/tensorrt_optimization/Tesla_V100_SXM2_32GB_run01/engines/trt_fp32_from_fp32_onnx.engine",
+  "input": "results/phase4/cpp_deployment/Tesla_V100_SXM2_32GB_run01/input_pixel_values.bin",
+  "mode": "both",
+  "warmup_runs": 1,
+  "measured_runs": 3,
+  "trt_version_int": "100400",
+  "input_read_ms": 4.76218,
+  "engine_load_ms": 625.597,
+  "memory_source": "nvidia-smi compute-apps for this process",
+  "e2e_cpu_to_cpu": {
+    "load_time_s": 0.625597,
+    "first_inference_ms": 71.435861,
+    "latency": {
+      "runs": 3,
+      "mean_ms": 24.765896,
+      "p50_ms": 24.739631,
+      "p95_ms": 24.818563,
+      "p99_ms": 24.825579,
+      "min_ms": 24.730725,
+      "max_ms": 24.827333,
+      "throughput_samples_per_s": 40.378107
+    },
+    "process_gpu_memory_mib": {
+      "after_load": -1.000000,
+      "after_benchmark": -1.000000
+    }
+  },
+  "device_resident": {
+    "load_time_s": 0.625597,
+    "first_inference_ms": 23.391993,
+    "latency": {
+      "runs": 3,
+      "mean_ms": 23.464043,
+      "p50_ms": 23.278865,
+      "p95_ms": 24.297273,
+      "p99_ms": 24.387798,
+      "min_ms": 22.702836,
+      "max_ms": 24.410429,
+      "throughput_samples_per_s": 42.618401
+    },
+    "process_gpu_memory_mib": {
+      "after_load": -1.000000,
+      "after_benchmark": -1.000000
+    }
+  }
+}

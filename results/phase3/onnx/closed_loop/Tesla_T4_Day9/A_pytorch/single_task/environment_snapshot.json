@@ -1,0 +1,30 @@
+{
+  "python": "/workspace/embodied_infer/.venv-ort-gpu/bin/python",
+  "platform": "Linux-6.6.117-45.14.1.tl4.x86_64-x86_64-with-glibc2.39",
+  "cuda_available": true,
+  "torch": "2.7.0+cu126",
+  "torch_cuda": "12.6",
+  "cudnn": 90501,
+  "vision_backend": "pytorch",
+  "python_path_bridge": [
+    "/workspace/embodied_infer/.venv-vla/lib/python3.11/site-packages",
+    "/workspace/embodied_infer/third_party/LIBERO"
+  ],
+  "gpu": "Tesla T4",
+  "gpu_capability": [
+    7,
+    5
+  ],
+  "gpu_memory_gib": 14.56,
+  "lerobot": "0.4.4",
+  "mujoco": "2.3.3",
+  "robosuite": "1.4.0",
+  "onnxruntime": "1.24.1",
+  "onnxruntime_file": "/workspace/embodied_infer/.venv-ort-gpu/lib/python3.11/site-packages/onnxruntime/__init__.py",
+  "providers": [
+    "TensorrtExecutionProvider",
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "nvidia_smi": "Tesla T4, 580.178.04, 15360, 3"
+}

@@ -1,0 +1,18 @@
+model:
+  scene: configs/franka_scene.xml
+render:
+  backend: egl
+  egl_platform: surfaceless
+  width: 320
+  height: 240
+  camera: external_camera
+simulation:
+  duration_s: 6.0
+  render_every: 10
+  video_fps: 30
+policy:
+  amplitude: 0.12
+  frequency: 0.35
+  gripper_cycle_s: 3.0
+output:
+  results_dir: results/phase1

@@ -1,0 +1,90 @@
+{
+  "load": {
+    "load_time_s": 33.602,
+    "model_path": "/workspace/embodied_infer/models/smolvla_libero_spatial",
+    "policy_type": "smolvla",
+    "device": "cuda"
+  },
+  "warmup": {
+    "first_infer_ms": 1049.87,
+    "warmup_actions": 50
+  },
+  "episode": {
+    "task_id": 8,
+    "seed": 1000,
+    "success": false,
+    "failure_type": "max_steps_timeout",
+    "error": null,
+    "steps": 280,
+    "sim_time_s": 0.56,
+    "wall_time_s": 78.269,
+    "action_frequency_hz": 3.577,
+    "reward": 0.0,
+    "policy_ms": {
+      "count": 280,
+      "mean_ms": 11.1939,
+      "p50_ms": 0.0026,
+      "p95_ms": 0.0034,
+      "p99_ms": 517.7882,
+      "max_ms": 539.061,
+      "hz": 89.33
+    },
+    "env_step_ms": {
+      "count": 280,
+      "mean_ms": 268.2629,
+      "p50_ms": 261.3969,
+      "p95_ms": 320.4733,
+      "p99_ms": 349.3443,
+      "max_ms": 369.3488,
+      "hz": 3.73
+    },
+    "video_frames": 280,
+    "video_path": "phase2/single_task/episode.mp4",
+    "steps_csv": "phase2/single_task/steps.csv"
+  },
+  "backend": {
+    "load_time_s": 33.602,
+    "first_infer_ms": 1049.87,
+    "inference": {
+      "count": 7,
+      "mean_ms": 595.7921,
+      "p50_ms": 515.6968,
+      "p95_ms": 1049.8699,
+      "p99_ms": 1049.8699,
+      "max_ms": 1049.8699,
+      "hz": 1.68
+    },
+    "preprocess": {
+      "count": 7,
+      "mean_ms": 4.0069,
+      "p50_ms": 1.6031,
+      "p95_ms": 18.4531,
+      "p99_ms": 18.4531,
+      "max_ms": 18.4531,
+      "hz": 249.57
+    },
+    "postprocess": {
+      "count": 7,
+      "mean_ms": 0.7025,
+      "p50_ms": 0.3939,
+      "p95_ms": 2.538,
+      "p99_ms": 2.538,
+      "max_ms": 2.538,
+      "hz": 1423.57
+    },
+    "actions_per_infer": {
+      "count": 7,
+      "mean": 50.0,
+      "min": 50,
+      "max": 50
+    },
+    "gpu_memory": {
+      "available": true,
+      "device": "Tesla T4",
+      "allocated_gib": 1.137,
+      "reserved_gib": 1.234,
+      "peak_allocated_gib": 1.185,
+      "peak_reserved_gib": 1.234
+    }
+  }
+}

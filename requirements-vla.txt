@@ -1,0 +1,13 @@
+lerobot==0.4.4
+torch==2.7.0+cu126
+numpy==1.26.4
+mujoco==2.3.3
+robosuite==1.4.0
+gym==0.25.2
+bddl==1.0.1
+easydict==1.9
+hydra-core==1.3.2
+pyyaml
+imageio
+imageio-ffmpeg
+pytest

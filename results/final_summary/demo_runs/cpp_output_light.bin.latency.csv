@@ -1,0 +1,7 @@
+scope,iteration,wall_ms
+e2e_cpu_to_cpu,1,24.8273
+e2e_cpu_to_cpu,2,24.7396
+e2e_cpu_to_cpu,3,24.7307
+device_resident,1,24.4104
+device_resident,2,23.2789
+device_resident,3,22.7028

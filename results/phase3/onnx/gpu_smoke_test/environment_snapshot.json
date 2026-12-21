@@ -1,0 +1,24 @@
+{
+  "environment": ".venv-ort-gpu",
+  "python": "3.11.1",
+  "python_executable": "/workspace/embodied_infer/.venv-ort-gpu/bin/python",
+  "sys_prefix": "/workspace/embodied_infer/.venv-ort-gpu",
+  "sys_base_prefix": "/root/.pyenv/versions/3.11.1",
+  "host": "d74e95c333f4",
+  "torch_version": "2.7.0+cu126",
+  "torch_file": "/root/.pyenv/versions/3.11.1/lib/python3.11/site-packages/torch/__init__.py",
+  "torch_cuda": "12.6",
+  "cuda_available": true,
+  "cudnn_version": 90501,
+  "onnxruntime_version": "1.24.1",
+  "onnxruntime_file": "/workspace/embodied_infer/.venv-ort-gpu/lib/python3.11/site-packages/onnxruntime/__init__.py",
+  "onnxruntime_build_info": "ORT Build Info: git-branch=HEAD, git-commit-id=470ae16099, build type=Release",
+  "onnxruntime_cuda_version": "12.8",
+  "onnxruntime_package_name": "onnxruntime-gpu",
+  "available_providers_before_session": [
+    "TensorrtExecutionProvider",
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "nvidia_smi_query": "Tesla T4, 580.178.04, 16384, 3, 7.5"
+}

@@ -1,0 +1,10 @@
+group,task_id,seed,success,failure_type,error,steps,sim_time_s,wall_time_s,total_wall_s,reward,model_calls,cached_action_steps,model_call_mean_ms,model_call_p95_ms,policy_mean_ms,env_step_mean_ms,action_dim_mismatch,action_nan_inf,action_out_of_range,adapter_rejected,video_path,steps_csv
+A_pytorch,0,1000,True,,,78,0.156,27.409,27.653,1.0,8,70,454.887,484.8743,46.6625,304.6618,0,0,0,0,task_0/episode_00/episode.mp4,task_0/episode_00/steps.csv
+A_pytorch,0,1001,True,,,78,0.156,26.712,26.972,1.0,8,70,445.008,460.764,45.6497,296.7306,0,0,0,0,task_0/episode_01/episode.mp4,task_0/episode_01/steps.csv
+A_pytorch,0,1002,False,max_steps_timeout,,280,0.56,92.354,92.817,0.0,28,252,453.3808,510.5548,45.3456,284.4077,0,0,0,0,task_0/episode_02/episode.mp4,task_0/episode_02/steps.csv
+A_pytorch,2,1000,True,,,90,0.18,30.703,30.956,1.0,9,81,445.7552,467.6967,44.5833,296.4903,0,0,0,0,task_2/episode_00/episode.mp4,task_2/episode_00/steps.csv
+A_pytorch,2,1001,True,,,99,0.198,33.659,33.932,1.0,10,89,444.5019,473.8866,44.9066,295.0074,0,0,0,0,task_2/episode_01/episode.mp4,task_2/episode_01/steps.csv
+A_pytorch,2,1002,True,,,94,0.188,31.264,31.537,1.0,10,84,444.5253,476.4505,47.297,285.224,0,0,0,0,task_2/episode_02/episode.mp4,task_2/episode_02/steps.csv
+A_pytorch,8,1000,False,max_steps_timeout,,280,0.56,91.675,92.165,0.0,28,252,439.2127,455.4692,43.9288,283.409,0,0,0,0,task_8/episode_00/episode.mp4,task_8/episode_00/steps.csv
+A_pytorch,8,1001,True,,,275,0.55,88.057,88.512,1.0,28,247,442.1191,474.6605,45.023,275.1109,0,0,0,0,task_8/episode_01/episode.mp4,task_8/episode_01/steps.csv
+A_pytorch,8,1002,False,max_steps_timeout,,280,0.56,88.107,88.615,0.0,28,252,444.7524,466.9061,44.4824,270.1129,0,0,0,0,task_8/episode_02/episode.mp4,task_8/episode_02/steps.csv

@@ -1,0 +1,21 @@
+{
+  "import_order": [
+    "torch",
+    "onnxruntime"
+  ],
+  "torch_imported_before_ort": true,
+  "torch_cuda_is_available": true,
+  "torch_version": "2.7.0+cu126",
+  "torch_version_cuda": "12.6",
+  "cudnn_version": 90501,
+  "onnxruntime_version": "1.24.1",
+  "onnxruntime_file": "/workspace/embodied_infer/.venv-ort-gpu/lib/python3.11/site-packages/onnxruntime/__init__.py",
+  "onnxruntime_available_providers": [
+    "TensorrtExecutionProvider",
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "cuda_execution_provider_available": true,
+  "tensorrt_execution_provider_listed": true,
+  "note": "TensorrtExecutionProvider \u51fa\u73b0\u5728 ORT GPU wheel \u7684 provider \u5217\u8868\u4e2d\uff0c\u4f46\u672c\u8f6e\u672a\u4f7f\u7528\u3001\u672a\u5b89\u88c5 TensorRT\u3002"
+}

@@ -1,0 +1,33 @@
+{
+  "model": "basic_verification",
+  "mujoco_version": "3.3.2",
+  "render_env": {
+    "MUJOCO_GL": "egl",
+    "EGL_PLATFORM": "surfaceless",
+    "DISPLAY": "<unset>"
+  },
+  "n_steps": 300,
+  "sim_time_s": 0.6,
+  "image_shape": [
+    240,
+    320,
+    3
+  ],
+  "image_dtype": "uint8",
+  "step_timing": {
+    "count": 300,
+    "mean_ms": 0.004,
+    "p50_ms": 0.0038,
+    "p95_ms": 0.0039,
+    "max_ms": 0.0519,
+    "hz": 249923.9
+  },
+  "render_timing": {
+    "count": 1,
+    "mean_ms": 229.4313,
+    "p50_ms": 229.4313,
+    "p95_ms": 229.4313,
+    "max_ms": 229.4313,
+    "hz": 4.36
+  }
+}

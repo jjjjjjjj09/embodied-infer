@@ -1,0 +1,73 @@
+[
+  {
+    "task_id": 8,
+    "seed": 1000,
+    "success": false,
+    "failure_type": "max_steps_timeout",
+    "error": null,
+    "steps": 280,
+    "sim_time_s": 0.56,
+    "wall_time_s": 98.521,
+    "total_wall_s": 98.999,
+    "action_frequency_hz": 2.842,
+    "reward": 0.0,
+    "policy_ms": {
+      "count": 280,
+      "mean_ms": 44.7813,
+      "p50_ms": 0.0082,
+      "p95_ms": 448.9968,
+      "p99_ms": 468.3742,
+      "max_ms": 500.3731,
+      "hz": 22.33
+    },
+    "model_calls": 28,
+    "cached_action_steps": 252,
+    "model_call_ms": {
+      "count": 28,
+      "mean_ms": 447.7314,
+      "p50_ms": 448.245,
+      "p95_ms": 470.4597,
+      "p99_ms": 500.3731,
+      "max_ms": 500.3731,
+      "hz": 2.23
+    },
+    "cached_action_ms": {
+      "count": 252,
+      "mean_ms": 0.009,
+      "p50_ms": 0.0082,
+      "p95_ms": 0.01,
+      "p99_ms": 0.0321,
+      "max_ms": 0.0659,
+      "hz": 110740.02
+    },
+    "env_step_ms": {
+      "count": 280,
+      "mean_ms": 307.003,
+      "p50_ms": 301.8994,
+      "p95_ms": 359.8547,
+      "p99_ms": 389.7393,
+      "max_ms": 402.1195,
+      "hz": 3.26
+    },
+    "cumulative_ms": {
+      "policy": 12538.754,
+      "model_call": 12536.479,
+      "cached_action": 2.276,
+      "env_step": 85960.827,
+      "video_capture": 13.979,
+      "video_encode": 477.662
+    },
+    "video_frames": 280,
+    "video_path": "task_8/episode_00/episode.mp4",
+    "steps_csv": "task_8/episode_00/steps.csv",
+    "action_checks": {
+      "available": true,
+      "actions": 280,
+      "dimension_mismatch": 0,
+      "nan_inf": 0,
+      "out_of_range_after_adapter": 0
+    },
+    "adapter_rejected": 0,
+    "group": "A_pytorch"
+  }
+]

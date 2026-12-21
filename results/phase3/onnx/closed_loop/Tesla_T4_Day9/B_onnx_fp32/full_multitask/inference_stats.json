@@ -1,0 +1,86 @@
+{
+  "load_time_s": 16.219,
+  "first_infer_ms": 0.0,
+  "first_infer_wall_ms": 0.0,
+  "inference": {
+    "count": 142,
+    "mean_ms": 582.5916,
+    "p50_ms": 576.7937,
+    "p95_ms": 633.6738,
+    "p99_ms": 688.5806,
+    "max_ms": 726.9968,
+    "hz": 1.72
+  },
+  "inference_wall": {
+    "count": 142,
+    "mean_ms": 582.7291,
+    "p50_ms": 576.917,
+    "p95_ms": 633.8015,
+    "p99_ms": 688.7463,
+    "max_ms": 727.1572,
+    "hz": 1.72
+  },
+  "precision_config": "fp16",
+  "autocast_enabled": true,
+  "autocast_dtype": "torch.float16",
+  "denoising_steps": 10,
+  "runtime_dtype_probe": {},
+  "preprocess": {
+    "count": 142,
+    "mean_ms": 1.5705,
+    "p50_ms": 1.5138,
+    "p95_ms": 1.8371,
+    "p99_ms": 2.35,
+    "max_ms": 3.3792,
+    "hz": 636.74
+  },
+  "postprocess": {
+    "count": 142,
+    "mean_ms": 0.423,
+    "p50_ms": 0.4089,
+    "p95_ms": 0.5215,
+    "p99_ms": 0.5697,
+    "max_ms": 0.5756,
+    "hz": 2364.24
+  },
+  "actions_per_infer": {
+    "count": 142,
+    "mean": 10.0,
+    "min": 10,
+    "max": 10
+  },
+  "gpu_memory": {
+    "available": true,
+    "device": "Tesla T4",
+    "allocated_gib": 0.871,
+    "reserved_gib": 1.041,
+    "peak_allocated_gib": 1.009,
+    "peak_reserved_gib": 1.041
+  },
+  "vision_backend": {
+    "mode": "onnx_fp32",
+    "model_path": "results/phase3/onnx/exported_models/vision_connector.onnx",
+    "session_providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "native_vision_dtype": "torch.bfloat16",
+    "output_cast_to_native_dtype": true,
+    "calls": 287,
+    "latency": {
+      "count": 287,
+      "mean_ms": 110.559,
+      "p50_ms": 114.3652,
+      "p95_ms": 117.1442,
+      "p99_ms": 119.3855,
+      "max_ms": 444.5079,
+      "hz": 9.04
+    },
+    "output_shape": [
+      1,
+      64,
+      960
+    ],
+    "errors": []
+  }
+}

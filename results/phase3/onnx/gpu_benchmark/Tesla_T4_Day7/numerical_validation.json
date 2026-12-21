@@ -1,0 +1,72 @@
+{
+  "reference": "B0_pytorch_gpu_fp32",
+  "threshold": 0.001,
+  "comparisons": [
+    {
+      "name": "B1_vs_B0",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 4.57763671875e-05,
+      "mean_abs_error": 4.931789536991952e-06,
+      "reference_has_nan": false,
+      "reference_has_inf": false,
+      "has_nan": false,
+      "has_inf": false,
+      "threshold": 0.001,
+      "passed": true
+    },
+    {
+      "name": "B2a_vs_B0",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 4.57763671875e-05,
+      "mean_abs_error": 4.931789536991952e-06,
+      "reference_has_nan": false,
+      "reference_has_inf": false,
+      "has_nan": false,
+      "has_inf": false,
+      "threshold": 0.001,
+      "passed": true
+    },
+    {
+      "name": "B2b_vs_B0",
+      "reference_shape": [
+        1,
+        64,
+        960
+      ],
+      "shape": [
+        1,
+        64,
+        960
+      ],
+      "shape_match": true,
+      "max_abs_error": 4.57763671875e-05,
+      "mean_abs_error": 4.931789536991952e-06,
+      "reference_has_nan": false,
+      "reference_has_inf": false,
+      "has_nan": false,
+      "has_inf": false,
+      "threshold": 0.001,
+      "passed": true
+    }
+  ]
+}

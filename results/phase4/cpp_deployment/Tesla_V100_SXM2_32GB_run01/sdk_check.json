@@ -1,0 +1,36 @@
+{
+  "source": "NVIDIA/TensorRT official GitHub repository",
+  "source_url": "https://github.com/NVIDIA/TensorRT/tree/release/10.4/include",
+  "branch": "release/10.4",
+  "commit": "08ad45bf3df848e722dfdc7d01474b5ba2eff7e9",
+  "header_version": {
+    "major": 10,
+    "minor": 4,
+    "patch": 0,
+    "build": 26
+  },
+  "header_dir": "third_party/tensorrt_sdk/include",
+  "runtime_library": ".venv-trt/lib/python3.11/site-packages/tensorrt_libs/libnvinfer.so.10",
+  "runtime_library_sha256": "49696970147486a17b191ef17c2befc8335f60a7b1d8896e721b996f94c7e6a1",
+  "runtime_version_int": 100400,
+  "runtime_version_interpretation": "10.4.0",
+  "required_headers_downloaded": [
+    "NvInfer.h",
+    "NvInferRuntime.h",
+    "NvInferRuntimeBase.h",
+    "NvInferRuntimeCommon.h",
+    "NvInferVersion.h",
+    "NvInferImpl.h",
+    "NvInferLegacyDims.h",
+    "NvInferPlugin.h",
+    "NvInferPluginUtils.h",
+    "NvInferSafeRuntime.h",
+    "NvInferConsistency.h",
+    "NvInferConsistencyImpl.h",
+    "NvInferRuntimePlugin.h",
+    "NvOnnxConfig.h"
+  ],
+  "onnx_parser_header": "not required: this deployment loads an existing engine only",
+  "installation_scope": "project-local third_party/tensorrt_sdk; no system TensorRT install; no sudo; no overwrite of .venv-trt libraries",
+  "compatibility_evidence": "minimal C++ program returned 100400 from libnvinfer.so.10; real Day2 FP32 engine deserialized and executed successfully"
+}

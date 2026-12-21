@@ -1,0 +1,16 @@
+{
+  "g++": "/usr/bin/g++",
+  "cmake": "/root/.pyenv/shims/cmake",
+  "cuda_runtime_headers": [
+    "/usr/local/cuda-12.2/include/cuda_runtime.h",
+    "/usr/local/cuda/include/cuda_runtime.h"
+  ],
+  "NvInfer_h": [],
+  "NvOnnxParser_h": [],
+  "tensorrt_cpp_libs": [
+    "/workspace/embodied_infer/.venv-trt/lib/python3.11/site-packages/tensorrt_libs/libnvinfer.so.10",
+    "/workspace/embodied_infer/.venv-trt/lib/python3.11/site-packages/tensorrt_libs/libnvonnxparser.so.10"
+  ],
+  "ready_for_direct_cpp_tensorrt": false,
+  "note": "\u53ea\u8bfb\u68c0\u67e5\uff1b\u672a\u5b89\u88c5 SDK\u3001\u672a\u7f16\u5199\u6216\u7f16\u8bd1 C++ \u7a0b\u5e8f\u3002"
+}

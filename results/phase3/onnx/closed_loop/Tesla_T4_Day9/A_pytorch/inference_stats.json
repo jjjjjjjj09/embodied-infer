@@ -1,0 +1,73 @@
+{
+  "load_time_s": 16.411,
+  "first_infer_ms": 0.0,
+  "first_infer_wall_ms": 0.0,
+  "inference": {
+    "count": 28,
+    "mean_ms": 445.6026,
+    "p50_ms": 446.1412,
+    "p95_ms": 468.3326,
+    "p99_ms": 498.0865,
+    "max_ms": 498.0865,
+    "hz": 2.24
+  },
+  "inference_wall": {
+    "count": 28,
+    "mean_ms": 445.7348,
+    "p50_ms": 446.2667,
+    "p95_ms": 468.4663,
+    "p99_ms": 498.2292,
+    "max_ms": 498.2292,
+    "hz": 2.24
+  },
+  "precision_config": "fp16",
+  "autocast_enabled": true,
+  "autocast_dtype": "torch.float16",
+  "denoising_steps": 10,
+  "runtime_dtype_probe": {},
+  "preprocess": {
+    "count": 28,
+    "mean_ms": 1.5221,
+    "p50_ms": 1.4952,
+    "p95_ms": 1.6272,
+    "p99_ms": 1.7014,
+    "max_ms": 1.7014,
+    "hz": 656.98
+  },
+  "postprocess": {
+    "count": 28,
+    "mean_ms": 0.4305,
+    "p50_ms": 0.42,
+    "p95_ms": 0.5242,
+    "p99_ms": 0.5395,
+    "max_ms": 0.5395,
+    "hz": 2323.01
+  },
+  "actions_per_infer": {
+    "count": 28,
+    "mean": 10.0,
+    "min": 10,
+    "max": 10
+  },
+  "gpu_memory": {
+    "available": true,
+    "device": "Tesla T4",
+    "allocated_gib": 0.871,
+    "reserved_gib": 1.041,
+    "peak_allocated_gib": 1.009,
+    "peak_reserved_gib": 1.041
+  },
+  "vision_backend": {
+    "mode": "pytorch",
+    "model_path": null,
+    "session_providers": null,
+    "native_vision_dtype": null,
+    "output_cast_to_native_dtype": true,
+    "calls": 0,
+    "latency": {
+      "count": 0
+    },
+    "output_shape": null,
+    "errors": []
+  }
+}

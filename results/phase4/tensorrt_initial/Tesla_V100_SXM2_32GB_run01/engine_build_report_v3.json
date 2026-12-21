@@ -1,0 +1,59 @@
+{
+  "onnx": "results/phase3/onnx/fp16/vision_connector_fp16_v5.onnx",
+  "engine": "results/phase4/tensorrt_initial/Tesla_V100_SXM2_32GB_run01/engines/vision_connector_constrained_fp16.engine",
+  "engine_size_bytes": 197464804,
+  "build_time_s": 6.8037,
+  "fp16_flag": true,
+  "fp32_forced_layer_count": 26,
+  "fp32_forced_layers": [
+    "/vision_model/embeddings/Reshape",
+    "/vision_model/embeddings/Transpose",
+    "/vision_model/embeddings/Cast_2",
+    "/vision_model/embeddings/Constant_7_output_0",
+    "/vision_model/embeddings/Constant_8_output_0",
+    "/vision_model/embeddings/Range",
+    "/vision_model/embeddings/Cast_3",
+    "/vision_model/embeddings/Constant_9_output_0",
+    "/vision_model/embeddings/Constant_10_output_0",
+    "/vision_model/embeddings/Range_1",
+    "/vision_model/embeddings/Cast_4",
+    "/vision_model/embeddings/Div",
+    "/vision_model/embeddings/Constant_11_output_0",
+    "/vision_model/embeddings/Mul",
+    "/vision_model/embeddings/Cast_5",
+    "/vision_model/embeddings/Div_1",
+    "/vision_model/embeddings/Constant_12_output_0",
+    "/vision_model/embeddings/Mul_1",
+    "/vision_model/embeddings/Constant_14_output_0",
+    "/vision_model/embeddings/Expand",
+    "/vision_model/embeddings/Constant_18_output_0",
+    "/vision_model/embeddings/Expand_1",
+    "/vision_model/embeddings/Cast_8",
+    "/vision_model/embeddings/Constant_4_output_0",
+    "/vision_model/embeddings/ScatterND",
+    "/vision_model/embeddings/Add_2"
+  ],
+  "io": [
+    {
+      "name": "pixel_values",
+      "mode": "TensorIOMode.INPUT",
+      "dtype": "DataType.FLOAT",
+      "shape": [
+        1,
+        3,
+        512,
+        512
+      ]
+    },
+    {
+      "name": "visual_tokens",
+      "mode": "TensorIOMode.OUTPUT",
+      "dtype": "DataType.FLOAT",
+      "shape": [
+        1,
+        64,
+        960
+      ]
+    }
+  ]
+}
